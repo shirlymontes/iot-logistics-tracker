@@ -1,0 +1,501 @@
+timestamp,vehicle_id,driver_id,route,status,distance_km,speed_kmh,fuel_percent,fuel_consumption_rate,eta_minutes,traffic_condition,weather,delay_risk,vehicle_type,maintenance_status,battery_health,delivery_priority,latitude,longitude
+2026-05-07 2:01:04,TRK001,DRV030,Airport Cargo Terminal,Delivered,9,0,98.2,9.57,0,Heavy,Sunny,High,Motorcycle Courier,Needs Maintenance,70,Medium,14.530875,121.060944
+2026-05-07 2:04:04,TRK012,DRV010,Airport Cargo Terminal,Delayed,219,36,56.2,9.29,365,Light,Sunny,High,Cargo Truck,Good,97,Medium,14.736138,121.19245
+2026-05-07 2:04:04,TRK017,DRV005,North Hub,In Transit,265,72,47,6.27,220.8,Moderate,Rainy,High,Motorcycle Courier,Good,77,Low,14.588984,120.923156
+2026-05-07 2:13:04,TRK018,DRV024,East Distribution Center,In Transit,142,77,71.6,9.94,110.6,Light,Rainy,Low,Refrigerated Truck,Critical,79,Medium,14.748361,121.136314
+2026-05-07 2:17:04,TRK010,DRV003,Airport Cargo Terminal,Delayed,79,39,84.2,11.17,121.5,Light,Sunny,High,Cargo Truck,Good,81,Low,14.748665,121.029266
+2026-05-07 2:19:04,TRK020,DRV004,South Hub,In Transit,89,41,82.2,12.56,130.2,Heavy,Stormy,Medium,Cargo Truck,Needs Maintenance,83,Medium,14.724864,121.127603
+2026-05-07 2:20:04,TRK011,DRV022,North Hub,In Transit,75,75,85,12.76,60,Moderate,Sunny,Low,Refrigerated Truck,Good,85,Medium,14.644707,120.963105
+2026-05-07 2:24:04,TRK002,DRV030,Airport Cargo Terminal,Delayed,105,33,79,14.27,190.9,Heavy,Stormy,High,Cargo Truck,Good,100,Medium,14.752685,121.034926
+2026-05-07 2:24:04,TRK017,DRV025,Airport Cargo Terminal,Delivered,12,0,97.6,11.93,0,Heavy,Stormy,High,Cargo Truck,Good,92,Low,14.65369,121.132072
+2026-05-07 2:26:04,TRK014,DRV002,East Distribution Center,In Transit,100,57,80,11.01,105.3,Moderate,Rainy,Medium,Delivery Van,Good,76,Low,14.650084,120.920818
+2026-05-07 2:32:04,TRK020,DRV029,East Distribution Center,In Transit,123,67,75.4,8.54,110.1,Heavy,Rainy,Low,Motorcycle Courier,Good,100,Medium,14.737628,121.02144
+2026-05-07 2:32:04,TRK010,DRV001,West Logistics Hub,In Transit,108,78,78.4,10.17,83.1,Moderate,Sunny,Low,Delivery Van,Good,83,Low,14.683234,120.984205
+2026-05-07 2:35:04,TRK001,DRV021,West Logistics Hub,Delayed,197,35,60.6,5.56,337.7,Light,Stormy,High,Cargo Truck,Good,73,High,14.755245,120.926366
+2026-05-07 2:36:04,TRK019,DRV025,Airport Cargo Terminal,In Transit,113,45,77.4,10.49,150.7,Moderate,Sunny,Medium,Delivery Van,Critical,88,Low,14.503647,121.102206
+2026-05-07 2:37:04,TRK019,DRV015,Airport Cargo Terminal,In Transit,119,67,76.2,9.69,106.6,Light,Rainy,Low,Motorcycle Courier,Good,73,Low,14.52896,120.972568
+2026-05-07 2:38:04,TRK009,DRV020,Airport Cargo Terminal,In Transit,51,41,89.8,7.67,74.6,Moderate,Rainy,Medium,Delivery Van,Good,71,High,14.713681,120.944426
+2026-05-07 2:38:04,TRK010,DRV015,Airport Cargo Terminal,In Transit,207,74,58.6,6.83,167.8,Light,Rainy,High,Delivery Van,Good,89,High,14.710415,120.934032
+2026-05-07 2:39:04,TRK003,DRV016,North Hub,Delivered,11,0,97.8,6.7,0,Moderate,Rainy,High,Refrigerated Truck,Critical,77,Medium,14.618357,120.932027
+2026-05-07 2:44:04,TRK014,DRV009,North Hub,In Transit,278,72,44.4,10.55,231.7,Moderate,Stormy,High,Motorcycle Courier,Good,74,Medium,14.784694,120.942767
+2026-05-07 2:47:04,TRK016,DRV026,Central Depot,In Transit,41,67,91.8,14.98,36.7,Heavy,Sunny,Low,Cargo Truck,Good,70,High,14.564547,121.08824
+2026-05-07 2:51:04,TRK007,DRV001,West Logistics Hub,In Transit,189,78,62.2,14.7,145.4,Light,Stormy,Low,Refrigerated Truck,Good,70,Low,14.567079,121.188967
+2026-05-07 2:55:04,TRK010,DRV008,Airport Cargo Terminal,In Transit,84,49,83.2,12.32,102.9,Heavy,Sunny,Medium,Refrigerated Truck,Good,88,Medium,14.51557,120.957336
+2026-05-07 2:56:04,TRK004,DRV004,East Distribution Center,In Transit,180,47,64,5.55,229.8,Heavy,Stormy,Medium,Motorcycle Courier,Good,78,Low,14.60977,120.968818
+2026-05-07 2:57:04,TRK005,DRV019,East Distribution Center,Delayed,28,36,94.4,12.59,46.7,Heavy,Sunny,High,Motorcycle Courier,Good,100,High,14.767123,121.124993
+2026-05-07 2:58:04,TRK011,DRV009,Airport Cargo Terminal,In Transit,176,46,64.8,14.46,229.6,Light,Rainy,Medium,Refrigerated Truck,Good,83,Low,14.63749,121.045409
+2026-05-07 2:58:04,TRK013,DRV019,North Hub,In Transit,20,73,96,9.44,16.4,Heavy,Rainy,Low,Cargo Truck,Needs Maintenance,73,Low,14.604183,121.07414
+2026-05-07 2:58:04,TRK017,DRV011,West Logistics Hub,Delayed,246,37,50.8,9.58,398.9,Light,Stormy,High,Refrigerated Truck,Good,77,Low,14.731927,120.993
+2026-05-07 2:59:04,TRK003,DRV022,West Logistics Hub,In Transit,29,68,94.2,5.09,25.6,Light,Sunny,Low,Refrigerated Truck,Good,94,Medium,14.728336,120.948021
+2026-05-07 3:04:04,TRK008,DRV007,South Hub,Delayed,161,32,67.8,12.92,301.9,Light,Stormy,High,Cargo Truck,Good,81,Low,14.744916,121.190392
+2026-05-07 3:08:04,TRK007,DRV025,North Hub,Delayed,75,36,85,8.73,125,Moderate,Rainy,High,Delivery Van,Good,88,Low,14.616567,121.034608
+2026-05-07 3:09:04,TRK018,DRV030,West Logistics Hub,In Transit,24,77,95.2,9.06,18.7,Moderate,Sunny,Low,Cargo Truck,Needs Maintenance,83,High,14.537607,121.001089
+2026-05-07 3:13:04,TRK010,DRV028,Central Depot,Delivered,5,0,99,6.94,0,Heavy,Stormy,High,Delivery Van,Good,82,Low,14.785725,121.165069
+2026-05-07 3:18:04,TRK011,DRV026,Airport Cargo Terminal,In Transit,198,62,60.4,8.96,191.6,Moderate,Rainy,Low,Cargo Truck,Needs Maintenance,82,Medium,14.614145,120.931838
+2026-05-07 3:21:04,TRK016,DRV017,South Hub,In Transit,186,55,62.8,10.88,202.9,Light,Stormy,Medium,Refrigerated Truck,Critical,94,Low,14.736212,120.99193
+2026-05-07 3:25:04,TRK009,DRV013,West Logistics Hub,Delayed,190,37,62,13.6,308.1,Light,Stormy,High,Delivery Van,Good,73,Medium,14.687494,121.091505
+2026-05-07 3:29:04,TRK005,DRV013,Airport Cargo Terminal,In Transit,188,60,62.4,11.93,188,Moderate,Rainy,Low,Refrigerated Truck,Needs Maintenance,87,Medium,14.643053,121.106317
+2026-05-07 3:33:04,TRK020,DRV024,West Logistics Hub,In Transit,31,61,93.8,13.76,30.5,Light,Sunny,Low,Delivery Van,Needs Maintenance,83,High,14.606327,121.05169
+2026-05-07 3:33:04,TRK019,DRV024,North Hub,In Transit,231,61,53.8,14.68,227.2,Moderate,Stormy,High,Refrigerated Truck,Good,70,Low,14.506666,121.196562
+2026-05-07 3:36:04,TRK018,DRV028,West Logistics Hub,In Transit,40,65,92,11.03,36.9,Light,Sunny,Low,Motorcycle Courier,Critical,91,Medium,14.509695,120.983929
+2026-05-07 3:37:04,TRK005,DRV019,East Distribution Center,Delayed,49,33,90.2,9.55,89.1,Moderate,Stormy,High,Delivery Van,Needs Maintenance,79,Low,14.71453,121.077947
+2026-05-07 3:38:04,TRK006,DRV021,East Distribution Center,In Transit,191,48,61.8,8.71,238.8,Light,Stormy,Medium,Refrigerated Truck,Good,73,Low,14.536713,121.120652
+2026-05-07 3:39:04,TRK017,DRV023,Airport Cargo Terminal,Delayed,73,39,85.4,12.14,112.3,Light,Stormy,High,Refrigerated Truck,Needs Maintenance,91,Low,14.521533,121.104785
+2026-05-07 3:39:04,TRK017,DRV022,South Hub,In Transit,52,73,89.6,5.19,42.7,Moderate,Rainy,Low,Cargo Truck,Good,79,Medium,14.504408,121.013728
+2026-05-07 3:41:04,TRK004,DRV015,North Hub,Delivered,0,0,100,12.64,0,Heavy,Rainy,High,Motorcycle Courier,Good,81,Low,14.784556,121.113348
+2026-05-07 3:42:04,TRK019,DRV013,South Hub,In Transit,106,63,78.8,5.58,101,Heavy,Stormy,Low,Cargo Truck,Good,78,Medium,14.555931,121.133875
+2026-05-07 3:43:04,TRK002,DRV024,Airport Cargo Terminal,Delayed,293,31,41.4,5.23,567.1,Heavy,Stormy,High,Motorcycle Courier,Good,90,Low,14.685244,121.083496
+2026-05-07 3:43:04,TRK002,DRV022,Airport Cargo Terminal,In Transit,206,56,58.8,7.5,220.7,Moderate,Sunny,High,Refrigerated Truck,Good,70,Medium,14.701617,121.075067
+2026-05-07 3:49:04,TRK015,DRV005,Airport Cargo Terminal,In Transit,65,40,87,11.37,97.5,Heavy,Stormy,Medium,Delivery Van,Good,75,Medium,14.685179,121.194139
+2026-05-07 3:49:04,TRK007,DRV026,West Logistics Hub,In Transit,131,52,73.8,7.96,151.2,Heavy,Rainy,Medium,Motorcycle Courier,Good,84,Low,14.663352,120.961338
+2026-05-07 3:50:04,TRK017,DRV030,Central Depot,In Transit,89,68,82.2,7.78,78.5,Light,Sunny,Low,Motorcycle Courier,Needs Maintenance,86,Low,14.565553,121.019039
+2026-05-07 3:54:04,TRK012,DRV014,South Hub,Delayed,292,34,41.6,10.15,515.3,Light,Rainy,High,Cargo Truck,Good,78,Medium,14.574169,121.161225
+2026-05-07 3:56:04,TRK011,DRV004,Central Depot,In Transit,294,69,41.2,9.84,255.7,Moderate,Stormy,High,Delivery Van,Good,71,Low,14.618995,121.186226
+2026-05-07 3:57:04,TRK018,DRV003,North Hub,Delayed,99,35,80.2,11.57,169.7,Light,Rainy,High,Delivery Van,Good,83,Medium,14.683068,120.940606
+2026-05-07 3:58:04,TRK020,DRV023,Airport Cargo Terminal,Delayed,233,37,53.4,14.63,377.8,Heavy,Rainy,High,Motorcycle Courier,Critical,70,Low,14.719249,120.946849
+2026-05-07 3:59:04,TRK010,DRV017,Airport Cargo Terminal,In Transit,27,70,94.6,5.52,23.1,Light,Sunny,Low,Delivery Van,Good,85,Medium,14.562665,121.010612
+2026-05-07 4:05:04,TRK016,DRV014,West Logistics Hub,In Transit,89,57,82.2,12.52,93.7,Light,Sunny,Medium,Delivery Van,Good,75,High,14.595433,121.159932
+2026-05-07 4:08:04,TRK003,DRV011,West Logistics Hub,In Transit,77,80,84.6,13.71,57.8,Moderate,Stormy,Low,Cargo Truck,Critical,90,High,14.704796,120.970687
+2026-05-07 4:13:04,TRK017,DRV001,East Distribution Center,In Transit,264,44,47.2,13.1,360,Light,Sunny,High,Refrigerated Truck,Good,97,Medium,14.738204,121.072947
+2026-05-07 4:14:04,TRK002,DRV024,North Hub,Delayed,220,33,56,13.4,400,Light,Stormy,High,Delivery Van,Good,80,Medium,14.668997,121.028251
+2026-05-07 4:17:04,TRK018,DRV012,East Distribution Center,In Transit,186,62,62.8,13.9,180,Heavy,Stormy,Low,Refrigerated Truck,Needs Maintenance,96,High,14.520392,120.954368
+2026-05-07 4:19:04,TRK007,DRV022,Airport Cargo Terminal,In Transit,299,54,40.2,9.8,332.2,Heavy,Rainy,High,Cargo Truck,Needs Maintenance,89,Medium,14.642191,121.006531
+2026-05-07 4:25:04,TRK003,DRV008,Airport Cargo Terminal,Delayed,264,32,47.2,8.41,495,Light,Rainy,High,Cargo Truck,Good,77,Low,14.655725,121.043755
+2026-05-07 4:31:04,TRK015,DRV004,West Logistics Hub,In Transit,129,56,74.2,13.27,138.2,Moderate,Rainy,Medium,Motorcycle Courier,Good,88,Medium,14.669653,121.114854
+2026-05-07 4:32:04,TRK001,DRV015,East Distribution Center,In Transit,213,79,57.4,5.25,161.8,Heavy,Stormy,High,Motorcycle Courier,Good,98,Medium,14.784623,120.918181
+2026-05-07 4:36:04,TRK017,DRV009,East Distribution Center,In Transit,206,77,58.8,8.5,160.5,Moderate,Sunny,High,Motorcycle Courier,Good,77,Medium,14.627821,121.06441
+2026-05-07 4:39:04,TRK006,DRV018,West Logistics Hub,Delivered,9,0,98.2,9.8,0,Heavy,Sunny,High,Refrigerated Truck,Needs Maintenance,82,Medium,14.54945,121.023377
+2026-05-07 4:44:04,TRK012,DRV001,Airport Cargo Terminal,In Transit,148,49,70.4,10.07,181.2,Moderate,Sunny,Medium,Delivery Van,Good,87,Medium,14.736371,121.159406
+2026-05-07 4:44:04,TRK016,DRV015,South Hub,In Transit,205,71,59,6.6,173.2,Moderate,Rainy,High,Delivery Van,Good,95,Low,14.602163,121.141489
+2026-05-07 4:46:04,TRK002,DRV030,South Hub,In Transit,148,54,70.4,7.88,164.4,Heavy,Rainy,Medium,Refrigerated Truck,Needs Maintenance,89,Medium,14.535967,121.120478
+2026-05-07 4:49:04,TRK002,DRV010,Airport Cargo Terminal,In Transit,133,57,73.4,6.22,140,Light,Stormy,Medium,Delivery Van,Needs Maintenance,81,Medium,14.624953,121.164984
+2026-05-07 4:51:04,TRK018,DRV022,North Hub,In Transit,87,79,82.6,6.02,66.1,Light,Stormy,Low,Cargo Truck,Good,75,Medium,14.574047,121.122271
+2026-05-07 4:53:04,TRK005,DRV007,Airport Cargo Terminal,In Transit,292,59,41.6,7.2,296.9,Moderate,Rainy,High,Cargo Truck,Good,79,High,14.579534,121.029603
+2026-05-07 4:57:04,TRK012,DRV001,Central Depot,In Transit,49,40,90.2,14.95,73.5,Heavy,Rainy,Medium,Delivery Van,Good,81,High,14.788188,120.959078
+2026-05-07 4:58:04,TRK011,DRV014,Airport Cargo Terminal,In Transit,126,48,74.8,9.16,157.5,Moderate,Sunny,Medium,Refrigerated Truck,Good,99,Medium,14.787959,121.08489
+2026-05-07 5:04:04,TRK006,DRV011,Airport Cargo Terminal,In Transit,215,52,57,13.94,248.1,Heavy,Rainy,High,Delivery Van,Good,80,Medium,14.77562,121.00868
+2026-05-07 5:05:04,TRK016,DRV030,Central Depot,In Transit,152,58,69.6,7.24,157.2,Light,Sunny,Medium,Delivery Van,Good,83,Medium,14.66462,121.107569
+2026-05-07 5:08:04,TRK013,DRV014,North Hub,In Transit,232,46,53.6,6.07,302.6,Moderate,Stormy,High,Refrigerated Truck,Good,71,Medium,14.690202,121.061996
+2026-05-07 5:16:04,TRK012,DRV013,West Logistics Hub,Delayed,23,39,95.4,7.53,35.4,Heavy,Stormy,High,Cargo Truck,Needs Maintenance,97,Medium,14.566685,120.962432
+2026-05-07 5:17:04,TRK011,DRV011,East Distribution Center,Delivered,8,0,98.4,5.73,0,Moderate,Stormy,High,Cargo Truck,Needs Maintenance,86,Medium,14.530337,120.925232
+2026-05-07 5:19:04,TRK002,DRV018,North Hub,In Transit,228,63,54.4,8.16,217.1,Light,Rainy,High,Refrigerated Truck,Good,88,Medium,14.673284,121.071272
+2026-05-07 5:20:04,TRK019,DRV009,South Hub,In Transit,30,59,94,13.44,30.5,Moderate,Stormy,Medium,Cargo Truck,Good,92,Medium,14.798135,120.994389
+2026-05-07 5:29:04,TRK003,DRV009,Airport Cargo Terminal,In Transit,221,70,55.8,8.4,189.4,Heavy,Stormy,High,Refrigerated Truck,Good,73,Medium,14.763172,121.163179
+2026-05-07 5:31:04,TRK011,DRV014,South Hub,In Transit,28,74,94.4,10.77,22.7,Moderate,Rainy,Low,Motorcycle Courier,Good,74,Low,14.505517,121.17429
+2026-05-07 5:36:04,TRK018,DRV013,West Logistics Hub,In Transit,216,50,56.8,14.91,259.2,Moderate,Sunny,High,Refrigerated Truck,Critical,73,High,14.553232,121.125184
+2026-05-07 5:37:04,TRK018,DRV029,Central Depot,Delayed,276,34,44.8,9.61,487.1,Moderate,Rainy,High,Cargo Truck,Good,79,Low,14.553103,120.926611
+2026-05-07 5:39:04,TRK011,DRV010,South Hub,In Transit,144,55,71.2,14.19,157.1,Light,Stormy,Medium,Cargo Truck,Needs Maintenance,77,Medium,14.730556,120.933933
+2026-05-07 5:43:04,TRK019,DRV021,South Hub,Delayed,186,39,62.8,5.24,286.2,Heavy,Stormy,High,Motorcycle Courier,Good,97,Medium,14.69961,121.050213
+2026-05-07 5:48:04,TRK020,DRV009,South Hub,Delivered,11,0,97.8,9.92,0,Heavy,Rainy,High,Cargo Truck,Good,88,Medium,14.653871,120.928102
+2026-05-07 5:48:04,TRK016,DRV023,Central Depot,Delayed,86,38,82.8,11.1,135.8,Heavy,Sunny,High,Cargo Truck,Good,71,Medium,14.781292,121.103911
+2026-05-07 5:50:04,TRK006,DRV016,East Distribution Center,In Transit,139,72,72.2,7.41,115.8,Heavy,Sunny,Low,Refrigerated Truck,Critical,96,High,14.742,121.157407
+2026-05-07 6:03:04,TRK010,DRV026,North Hub,In Transit,222,80,55.6,11.17,166.5,Moderate,Sunny,High,Delivery Van,Good,76,Medium,14.680175,120.949877
+2026-05-07 6:04:04,TRK002,DRV020,West Logistics Hub,Delayed,272,38,45.6,13.51,429.5,Moderate,Rainy,High,Delivery Van,Good,93,Low,14.681831,121.138287
+2026-05-07 6:04:04,TRK016,DRV006,Airport Cargo Terminal,In Transit,149,45,70.2,14.49,198.7,Light,Rainy,Medium,Delivery Van,Good,72,Low,14.6188,120.939903
+2026-05-07 6:06:04,TRK009,DRV013,Airport Cargo Terminal,In Transit,119,62,76.2,13.12,115.2,Light,Sunny,Low,Motorcycle Courier,Good,74,Low,14.754677,121.019181
+2026-05-07 6:07:04,TRK008,DRV009,South Hub,Delayed,184,31,63.2,12.53,356.1,Heavy,Rainy,High,Delivery Van,Good,73,High,14.653894,120.984418
+2026-05-07 6:13:04,TRK009,DRV011,South Hub,In Transit,101,75,79.8,9.36,80.8,Heavy,Sunny,Low,Motorcycle Courier,Critical,88,Medium,14.742354,121.128686
+2026-05-07 6:15:04,TRK015,DRV013,North Hub,Delivered,8,0,98.4,12.29,0,Light,Stormy,High,Delivery Van,Good,77,Medium,14.501657,121.144638
+2026-05-07 6:19:04,TRK014,DRV007,Airport Cargo Terminal,In Transit,235,49,53,8.26,287.8,Moderate,Stormy,High,Delivery Van,Good,75,Medium,14.567662,120.948248
+2026-05-07 6:20:04,TRK003,DRV012,West Logistics Hub,Delayed,97,32,80.6,13.04,181.9,Light,Rainy,High,Motorcycle Courier,Good,77,Medium,14.63231,121.021346
+2026-05-07 6:22:04,TRK004,DRV017,North Hub,In Transit,198,52,60.4,12.5,228.5,Heavy,Stormy,Medium,Refrigerated Truck,Good,93,Medium,14.539318,121.139218
+2026-05-07 6:23:04,TRK016,DRV022,Central Depot,In Transit,251,66,49.8,11.96,228.2,Heavy,Sunny,High,Delivery Van,Good,88,Medium,14.790791,121.056929
+2026-05-07 6:24:04,TRK019,DRV003,Central Depot,In Transit,200,55,60,11.88,218.2,Moderate,Sunny,Medium,Motorcycle Courier,Good,78,Medium,14.522541,121.118457
+2026-05-07 6:27:04,TRK018,DRV005,Central Depot,In Transit,44,47,91.2,7.27,56.2,Light,Stormy,Medium,Delivery Van,Good,73,Medium,14.589358,121.134014
+2026-05-07 6:30:04,TRK007,DRV014,East Distribution Center,In Transit,168,76,66.4,12.8,132.6,Heavy,Stormy,Low,Motorcycle Courier,Good,74,Medium,14.53103,121.020608
+2026-05-07 6:31:04,TRK019,DRV027,Central Depot,In Transit,31,59,93.8,7.94,31.5,Heavy,Stormy,Medium,Motorcycle Courier,Good,82,Medium,14.613318,121.150969
+2026-05-07 6:41:04,TRK005,DRV024,Central Depot,In Transit,160,79,68,10.23,121.5,Light,Sunny,Low,Delivery Van,Needs Maintenance,100,Medium,14.57529,121.155185
+2026-05-07 6:44:04,TRK012,DRV022,Airport Cargo Terminal,In Transit,35,74,93,8.08,28.4,Light,Rainy,Low,Motorcycle Courier,Good,83,Medium,14.735431,121.198325
+2026-05-07 6:52:04,TRK009,DRV009,South Hub,In Transit,59,77,88.2,13.25,46,Heavy,Rainy,Low,Delivery Van,Good,79,Medium,14.779096,120.975918
+2026-05-07 6:52:04,TRK008,DRV021,Airport Cargo Terminal,In Transit,56,68,88.8,13.46,49.4,Moderate,Stormy,Low,Motorcycle Courier,Good,96,Medium,14.7349,121.125046
+2026-05-07 6:54:04,TRK004,DRV028,South Hub,In Transit,155,66,69,5.25,140.9,Moderate,Stormy,Low,Delivery Van,Good,74,Low,14.767029,121.003763
+2026-05-07 7:00:04,TRK017,DRV001,South Hub,In Transit,105,63,79,11.64,100,Moderate,Stormy,Low,Refrigerated Truck,Good,82,High,14.604119,121.064171
+2026-05-07 7:01:04,TRK011,DRV019,West Logistics Hub,In Transit,25,75,95,14.78,20,Heavy,Rainy,Low,Refrigerated Truck,Critical,82,Medium,14.567397,121.0198
+2026-05-07 7:08:04,TRK009,DRV023,East Distribution Center,In Transit,142,61,71.6,13.96,139.7,Light,Rainy,Low,Delivery Van,Good,78,Medium,14.561494,121.117688
+2026-05-07 7:09:04,TRK020,DRV029,Central Depot,In Transit,71,50,85.8,6.43,85.2,Heavy,Rainy,Medium,Refrigerated Truck,Good,88,Medium,14.529992,121.037775
+2026-05-07 7:14:04,TRK002,DRV012,Airport Cargo Terminal,In Transit,24,50,95.2,5.14,28.8,Light,Sunny,Medium,Refrigerated Truck,Good,85,Medium,14.759888,120.949389
+2026-05-07 7:15:04,TRK010,DRV019,South Hub,In Transit,203,45,59.4,9.71,270.7,Moderate,Rainy,High,Refrigerated Truck,Good,84,Low,14.727793,121.1138
+2026-05-07 7:16:04,TRK016,DRV025,West Logistics Hub,In Transit,271,68,45.8,8.56,239.1,Light,Rainy,High,Motorcycle Courier,Good,74,Low,14.683516,121.02588
+2026-05-07 7:16:04,TRK007,DRV027,North Hub,In Transit,166,46,66.8,14.79,216.5,Heavy,Sunny,Medium,Cargo Truck,Good,78,Medium,14.558572,121.003603
+2026-05-07 7:18:04,TRK018,DRV013,West Logistics Hub,In Transit,93,50,81.4,10.1,111.6,Heavy,Sunny,Medium,Refrigerated Truck,Good,86,High,14.653174,121.084539
+2026-05-07 7:21:04,TRK018,DRV004,South Hub,In Transit,256,55,48.8,7.29,279.3,Light,Sunny,High,Delivery Van,Critical,89,Medium,14.508256,121.151945
+2026-05-07 7:23:04,TRK012,DRV015,South Hub,In Transit,25,76,95,14.15,19.7,Moderate,Stormy,Low,Refrigerated Truck,Good,85,Medium,14.777574,120.954173
+2026-05-07 7:23:04,TRK009,DRV004,West Logistics Hub,In Transit,97,40,80.6,13.52,145.5,Moderate,Sunny,Medium,Cargo Truck,Needs Maintenance,72,Low,14.581888,121.043003
+2026-05-07 7:24:04,TRK001,DRV011,West Logistics Hub,Delivered,3,0,99.4,6.95,0,Heavy,Sunny,High,Refrigerated Truck,Good,87,Medium,14.576075,121.041285
+2026-05-07 7:26:04,TRK004,DRV018,Airport Cargo Terminal,Delayed,277,31,44.6,10.81,536.1,Moderate,Stormy,High,Motorcycle Courier,Needs Maintenance,80,Low,14.669023,121.141141
+2026-05-07 7:28:04,TRK015,DRV027,Central Depot,In Transit,83,45,83.4,6.64,110.7,Moderate,Stormy,Medium,Refrigerated Truck,Good,95,Low,14.73515,121.044271
+2026-05-07 7:30:04,TRK020,DRV009,Central Depot,In Transit,176,41,64.8,7.87,257.6,Moderate,Rainy,Medium,Delivery Van,Good,72,Low,14.5616,121.044912
+2026-05-07 7:30:04,TRK017,DRV009,North Hub,In Transit,156,60,68.8,5.5,156,Heavy,Stormy,Low,Cargo Truck,Good,96,High,14.721378,121.079229
+2026-05-07 7:30:04,TRK012,DRV008,Airport Cargo Terminal,Delayed,161,36,67.8,7.44,268.3,Heavy,Stormy,High,Cargo Truck,Good,97,High,14.63737,121.018344
+2026-05-07 7:42:04,TRK019,DRV005,East Distribution Center,Delayed,110,33,78,5.02,200,Heavy,Sunny,High,Cargo Truck,Needs Maintenance,93,Medium,14.565163,120.941347
+2026-05-07 7:47:04,TRK019,DRV026,South Hub,In Transit,78,51,84.4,11.8,91.8,Light,Sunny,Medium,Delivery Van,Critical,90,Medium,14.56079,121.076276
+2026-05-07 7:48:04,TRK013,DRV017,West Logistics Hub,In Transit,273,59,45.4,12.57,277.6,Moderate,Sunny,High,Motorcycle Courier,Good,83,Medium,14.79241,121.116566
+2026-05-07 8:01:04,TRK002,DRV018,East Distribution Center,Delayed,68,38,86.4,8.98,107.4,Light,Sunny,High,Cargo Truck,Good,97,Low,14.735281,121.184064
+2026-05-07 8:13:04,TRK003,DRV003,West Logistics Hub,In Transit,107,73,78.6,14.17,87.9,Light,Sunny,Low,Cargo Truck,Critical,75,Low,14.677069,121.008292
+2026-05-07 8:13:04,TRK014,DRV020,Airport Cargo Terminal,In Transit,244,73,51.2,8.36,200.5,Light,Sunny,High,Delivery Van,Good,93,Low,14.581506,121.019486
+2026-05-07 8:15:04,TRK009,DRV009,Central Depot,Delayed,207,32,58.6,6.62,388.1,Moderate,Rainy,High,Refrigerated Truck,Needs Maintenance,91,Low,14.733963,121.092609
+2026-05-07 8:29:04,TRK005,DRV021,South Hub,In Transit,82,46,83.6,7.29,107,Light,Rainy,Medium,Delivery Van,Good,78,Medium,14.538748,121.186215
+2026-05-07 8:30:04,TRK004,DRV013,South Hub,Delivered,11,0,97.8,9.02,0,Light,Stormy,High,Refrigerated Truck,Good,87,Low,14.747133,121.116516
+2026-05-07 8:35:04,TRK005,DRV025,South Hub,In Transit,75,52,85,10.97,86.5,Light,Sunny,Medium,Cargo Truck,Good,91,High,14.541066,121.170006
+2026-05-07 8:35:04,TRK015,DRV002,Airport Cargo Terminal,In Transit,99,48,80.2,13.83,123.8,Light,Rainy,Medium,Refrigerated Truck,Needs Maintenance,76,Low,14.760153,121.186753
+2026-05-07 8:36:04,TRK001,DRV013,West Logistics Hub,In Transit,20,59,96,6.3,20.3,Light,Sunny,Medium,Refrigerated Truck,Good,73,Medium,14.799123,121.193935
+2026-05-07 8:39:04,TRK019,DRV029,South Hub,In Transit,103,41,79.4,5.8,150.7,Light,Stormy,Medium,Refrigerated Truck,Critical,81,Medium,14.789106,121.013096
+2026-05-07 8:40:04,TRK010,DRV020,South Hub,In Transit,215,72,57,10.16,179.2,Moderate,Stormy,High,Delivery Van,Good,94,Medium,14.691736,121.160375
+2026-05-07 8:48:04,TRK003,DRV002,North Hub,In Transit,180,52,64,9.17,207.7,Moderate,Rainy,Medium,Delivery Van,Critical,100,Low,14.53836,121.129664
+2026-05-07 8:51:04,TRK003,DRV016,Airport Cargo Terminal,In Transit,35,54,93,11.43,38.9,Light,Sunny,Medium,Cargo Truck,Good,88,Low,14.738674,120.942415
+2026-05-07 8:52:04,TRK008,DRV005,East Distribution Center,In Transit,175,72,65,13.04,145.8,Moderate,Stormy,Low,Motorcycle Courier,Good,99,High,14.684589,120.925039
+2026-05-07 8:59:04,TRK008,DRV008,Airport Cargo Terminal,Delayed,267,30,46.6,12.73,534,Moderate,Sunny,High,Refrigerated Truck,Good,79,Low,14.617628,121.125231
+2026-05-07 9:02:04,TRK012,DRV029,Central Depot,In Transit,129,52,74.2,5.6,148.8,Moderate,Sunny,Medium,Cargo Truck,Good,75,Medium,14.667335,121.119195
+2026-05-07 9:03:04,TRK009,DRV029,East Distribution Center,In Transit,34,46,93.2,14.11,44.3,Moderate,Stormy,Medium,Delivery Van,Good,70,Low,14.507543,121.108335
+2026-05-07 9:05:04,TRK019,DRV006,East Distribution Center,In Transit,238,44,52.4,11.56,324.5,Heavy,Sunny,High,Cargo Truck,Needs Maintenance,78,Low,14.663675,120.931677
+2026-05-07 9:06:04,TRK002,DRV022,North Hub,In Transit,113,59,77.4,12.53,114.9,Moderate,Rainy,Medium,Motorcycle Courier,Good,100,Low,14.530894,121.000309
+2026-05-07 9:09:04,TRK011,DRV017,Airport Cargo Terminal,Delayed,63,34,87.4,11.88,111.2,Light,Rainy,High,Delivery Van,Good,85,Medium,14.565368,121.196411
+2026-05-07 9:15:04,TRK008,DRV026,South Hub,In Transit,65,54,87,6.05,72.2,Heavy,Sunny,Medium,Motorcycle Courier,Good,72,Medium,14.772766,121.061611
+2026-05-07 9:22:04,TRK004,DRV025,East Distribution Center,In Transit,172,41,65.6,6.06,251.7,Moderate,Sunny,Medium,Refrigerated Truck,Critical,97,Medium,14.593545,121.051843
+2026-05-07 9:28:04,TRK005,DRV023,South Hub,In Transit,25,54,95,8.52,27.8,Moderate,Stormy,Medium,Refrigerated Truck,Good,83,Medium,14.788465,121.033456
+2026-05-07 9:28:04,TRK008,DRV023,West Logistics Hub,Delayed,41,36,91.8,13.59,68.3,Light,Stormy,High,Delivery Van,Good,78,Medium,14.537833,120.938957
+2026-05-07 9:31:04,TRK017,DRV029,Central Depot,In Transit,173,79,65.4,14.68,131.4,Moderate,Stormy,Low,Delivery Van,Needs Maintenance,72,High,14.739039,120.98825
+2026-05-07 9:33:04,TRK001,DRV022,Central Depot,In Transit,148,76,70.4,6.14,116.8,Light,Rainy,Low,Refrigerated Truck,Good,78,Medium,14.561674,121.136337
+2026-05-07 9:33:04,TRK019,DRV009,West Logistics Hub,In Transit,155,75,69,7.29,124,Light,Stormy,Low,Refrigerated Truck,Good,85,Medium,14.707485,121.085416
+2026-05-07 9:35:04,TRK003,DRV020,North Hub,In Transit,74,52,85.2,7.54,85.4,Light,Sunny,Medium,Cargo Truck,Good,91,High,14.721421,121.141859
+2026-05-07 9:37:04,TRK005,DRV022,Airport Cargo Terminal,In Transit,290,51,42,5.26,341.2,Heavy,Rainy,High,Motorcycle Courier,Good,91,High,14.734989,120.979779
+2026-05-07 9:38:04,TRK012,DRV023,West Logistics Hub,In Transit,24,74,95.2,12.9,19.5,Heavy,Stormy,Low,Motorcycle Courier,Good,88,Low,14.79276,121.001069
+2026-05-07 9:40:04,TRK013,DRV027,Central Depot,In Transit,180,52,64,11.91,207.7,Heavy,Stormy,Medium,Refrigerated Truck,Good,100,Low,14.537566,120.960166
+2026-05-07 9:41:04,TRK015,DRV004,Airport Cargo Terminal,In Transit,203,62,59.4,13.88,196.5,Heavy,Sunny,High,Motorcycle Courier,Good,70,Medium,14.639197,120.979201
+2026-05-07 9:43:04,TRK017,DRV018,West Logistics Hub,In Transit,223,58,55.4,7.67,230.7,Moderate,Stormy,High,Motorcycle Courier,Critical,72,Medium,14.604343,121.103405
+2026-05-07 9:49:04,TRK007,DRV003,North Hub,In Transit,25,62,95,10.46,24.2,Light,Sunny,Low,Motorcycle Courier,Good,84,Low,14.561686,121.084105
+2026-05-07 9:53:04,TRK009,DRV029,South Hub,In Transit,62,63,87.6,7.92,59,Light,Rainy,Low,Delivery Van,Needs Maintenance,73,Low,14.646768,120.940003
+2026-05-07 9:54:04,TRK008,DRV007,East Distribution Center,In Transit,102,71,79.6,11.77,86.2,Light,Stormy,Low,Motorcycle Courier,Good,85,Medium,14.620963,121.125719
+2026-05-07 9:55:04,TRK003,DRV005,Airport Cargo Terminal,Delayed,130,30,74,9.28,260,Moderate,Sunny,High,Refrigerated Truck,Needs Maintenance,92,Medium,14.73129,121.048139
+2026-05-07 10:02:04,TRK013,DRV022,West Logistics Hub,Delayed,214,34,57.2,9.42,377.6,Heavy,Stormy,High,Motorcycle Courier,Needs Maintenance,96,Low,14.568032,121.099957
+2026-05-07 10:10:04,TRK003,DRV017,Airport Cargo Terminal,In Transit,77,70,84.6,6.25,66,Heavy,Rainy,Low,Motorcycle Courier,Good,95,Medium,14.643477,121.168744
+2026-05-07 10:13:04,TRK018,DRV021,Airport Cargo Terminal,Delayed,148,37,70.4,10.45,240,Heavy,Sunny,High,Delivery Van,Needs Maintenance,83,Low,14.732934,121.096849
+2026-05-07 10:13:04,TRK012,DRV012,West Logistics Hub,In Transit,215,63,57,13.26,204.8,Moderate,Sunny,High,Delivery Van,Needs Maintenance,81,Medium,14.600562,120.952128
+2026-05-07 10:24:04,TRK006,DRV007,Central Depot,In Transit,185,41,63,12.16,270.7,Moderate,Stormy,Medium,Cargo Truck,Good,87,Low,14.689468,121.119934
+2026-05-07 10:24:04,TRK001,DRV001,West Logistics Hub,In Transit,272,53,45.6,14.25,307.9,Heavy,Stormy,High,Refrigerated Truck,Good,87,Medium,14.784551,121.1834
+2026-05-07 10:32:04,TRK014,DRV025,East Distribution Center,In Transit,270,64,46,12.27,253.1,Light,Rainy,High,Refrigerated Truck,Good,72,Low,14.528516,121.148024
+2026-05-07 10:35:04,TRK013,DRV018,West Logistics Hub,Delayed,107,31,78.6,8.84,207.1,Heavy,Stormy,High,Delivery Van,Good,79,Low,14.797102,120.900071
+2026-05-07 10:36:04,TRK018,DRV017,East Distribution Center,In Transit,182,44,63.6,10.87,248.2,Light,Sunny,Medium,Motorcycle Courier,Good,95,High,14.669019,121.087384
+2026-05-07 10:42:04,TRK019,DRV022,North Hub,Delayed,58,32,88.4,7.58,108.8,Light,Rainy,High,Delivery Van,Good,88,Low,14.704068,120.92166
+2026-05-07 10:47:04,TRK007,DRV024,South Hub,In Transit,297,65,40.6,11.33,274.2,Heavy,Sunny,High,Delivery Van,Good,91,Low,14.741798,121.065068
+2026-05-07 10:49:04,TRK001,DRV006,Central Depot,In Transit,57,52,88.6,13.54,65.8,Heavy,Stormy,Medium,Refrigerated Truck,Good,83,Low,14.640562,121.183291
+2026-05-07 10:51:04,TRK001,DRV026,Airport Cargo Terminal,In Transit,245,73,51,12.41,201.4,Heavy,Rainy,High,Cargo Truck,Good,79,Medium,14.776161,120.903601
+2026-05-07 10:52:04,TRK014,DRV024,Central Depot,In Transit,117,58,76.6,11.03,121,Light,Stormy,Medium,Cargo Truck,Good,76,High,14.567809,121.092143
+2026-05-07 10:57:04,TRK019,DRV008,East Distribution Center,Delayed,222,35,55.6,9.91,380.6,Moderate,Stormy,High,Delivery Van,Good,97,High,14.775219,120.90159
+2026-05-07 11:09:04,TRK009,DRV026,South Hub,In Transit,120,71,76,12.32,101.4,Heavy,Rainy,Low,Delivery Van,Critical,85,Medium,14.666991,120.976693
+2026-05-07 11:20:04,TRK008,DRV011,East Distribution Center,Delivered,7,0,98.6,11.91,0,Heavy,Stormy,High,Cargo Truck,Good,99,Low,14.774702,121.084894
+2026-05-07 11:21:04,TRK004,DRV028,North Hub,Delivered,2,0,99.6,5.7,0,Moderate,Sunny,High,Refrigerated Truck,Good,94,Low,14.578071,120.947848
+2026-05-07 11:24:04,TRK006,DRV006,South Hub,In Transit,217,42,56.6,14.32,310,Light,Sunny,High,Motorcycle Courier,Good,87,High,14.683436,120.905433
+2026-05-07 11:27:04,TRK020,DRV006,North Hub,In Transit,256,67,48.8,10.63,229.3,Heavy,Rainy,High,Refrigerated Truck,Good,98,Medium,14.560108,121.160437
+2026-05-07 11:28:04,TRK016,DRV024,Airport Cargo Terminal,In Transit,128,78,74.4,8.57,98.5,Heavy,Sunny,Low,Delivery Van,Good,91,Medium,14.702127,121.035105
+2026-05-07 11:31:04,TRK003,DRV017,Central Depot,In Transit,109,52,78.2,5.85,125.8,Light,Stormy,Medium,Motorcycle Courier,Needs Maintenance,82,Medium,14.787289,121.069723
+2026-05-07 11:32:04,TRK007,DRV017,West Logistics Hub,Delayed,95,33,81,14.43,172.7,Heavy,Stormy,High,Motorcycle Courier,Critical,92,Low,14.681325,121.061952
+2026-05-07 11:34:04,TRK019,DRV026,Central Depot,Delayed,207,30,58.6,11.1,414,Moderate,Rainy,High,Refrigerated Truck,Good,71,High,14.516867,121.04569
+2026-05-07 11:38:04,TRK004,DRV010,West Logistics Hub,In Transit,61,71,87.8,8.14,51.5,Light,Stormy,Low,Delivery Van,Good,98,Low,14.714919,120.981283
+2026-05-07 11:38:04,TRK016,DRV019,Central Depot,In Transit,76,57,84.8,10.44,80,Moderate,Stormy,Medium,Cargo Truck,Needs Maintenance,93,Medium,14.517108,120.931645
+2026-05-07 11:39:04,TRK018,DRV019,South Hub,Delayed,241,34,51.8,6.78,425.3,Light,Stormy,High,Motorcycle Courier,Good,72,Medium,14.760778,121.041868
+2026-05-07 11:42:04,TRK019,DRV025,Airport Cargo Terminal,In Transit,124,51,75.2,10.37,145.9,Light,Sunny,Medium,Cargo Truck,Good,91,Medium,14.575075,120.91165
+2026-05-07 11:42:04,TRK012,DRV024,South Hub,In Transit,157,75,68.6,11.99,125.6,Light,Stormy,Low,Delivery Van,Good,86,Medium,14.645434,121.053737
+2026-05-07 11:43:04,TRK017,DRV013,South Hub,In Transit,104,64,79.2,15,97.5,Moderate,Stormy,Low,Delivery Van,Good,90,High,14.516913,121.159417
+2026-05-07 11:44:04,TRK005,DRV019,Central Depot,In Transit,143,53,71.4,6.83,161.9,Moderate,Stormy,Medium,Cargo Truck,Needs Maintenance,84,High,14.725384,121.169099
+2026-05-07 11:48:04,TRK006,DRV023,Airport Cargo Terminal,In Transit,153,64,69.4,12.46,143.4,Moderate,Stormy,Low,Motorcycle Courier,Good,92,Medium,14.689979,121.035085
+2026-05-07 11:48:04,TRK006,DRV028,Airport Cargo Terminal,In Transit,158,43,68.4,5.27,220.5,Heavy,Sunny,Medium,Motorcycle Courier,Critical,94,Low,14.604884,121.078904
+2026-05-07 11:50:04,TRK013,DRV027,North Hub,In Transit,231,78,53.8,6.76,177.7,Heavy,Rainy,High,Cargo Truck,Good,78,Low,14.797883,121.133315
+2026-05-07 11:54:04,TRK002,DRV016,Central Depot,In Transit,124,68,75.2,14.78,109.4,Heavy,Stormy,Low,Motorcycle Courier,Good,93,Medium,14.736091,120.933581
+2026-05-07 11:54:04,TRK018,DRV027,South Hub,In Transit,243,50,51.4,9.38,291.6,Heavy,Sunny,High,Cargo Truck,Critical,97,Medium,14.758396,121.145176
+2026-05-07 11:54:04,TRK010,DRV020,Airport Cargo Terminal,Delayed,124,32,75.2,13.34,232.5,Moderate,Sunny,High,Delivery Van,Good,95,Medium,14.685486,121.134439
+2026-05-07 11:56:04,TRK001,DRV022,North Hub,In Transit,23,76,95.4,8.77,18.2,Moderate,Stormy,Low,Delivery Van,Good,91,Medium,14.666665,120.987408
+2026-05-07 11:58:04,TRK017,DRV027,North Hub,Delayed,27,31,94.6,14.7,52.3,Heavy,Stormy,High,Delivery Van,Needs Maintenance,74,Low,14.597557,121.132042
+2026-05-07 11:58:04,TRK016,DRV017,South Hub,In Transit,217,50,56.6,11.67,260.4,Light,Sunny,High,Refrigerated Truck,Good,75,Medium,14.592079,120.917128
+2026-05-07 11:59:04,TRK003,DRV011,East Distribution Center,In Transit,153,56,69.4,12.56,163.9,Heavy,Sunny,Medium,Delivery Van,Good,80,Low,14.616396,120.948007
+2026-05-07 11:59:04,TRK008,DRV023,East Distribution Center,In Transit,95,40,81,14.96,142.5,Moderate,Stormy,Medium,Delivery Van,Needs Maintenance,91,High,14.633231,121.059562
+2026-05-07 12:05:04,TRK007,DRV013,North Hub,In Transit,39,49,92.2,9.83,47.8,Heavy,Stormy,Medium,Delivery Van,Good,90,Medium,14.646818,121.122492
+2026-05-07 12:08:04,TRK007,DRV025,West Logistics Hub,Delivered,19,0,96.2,8.76,0,Moderate,Stormy,High,Motorcycle Courier,Good,83,Medium,14.738738,121.167002
+2026-05-07 12:08:04,TRK014,DRV018,Airport Cargo Terminal,In Transit,216,75,56.8,5.94,172.8,Heavy,Sunny,High,Motorcycle Courier,Needs Maintenance,77,Medium,14.720869,121.030926
+2026-05-07 12:11:04,TRK008,DRV015,West Logistics Hub,In Transit,221,75,55.8,13.92,176.8,Light,Stormy,High,Refrigerated Truck,Good,76,Medium,14.630618,121.018788
+2026-05-07 12:15:04,TRK007,DRV010,North Hub,In Transit,189,75,62.2,12.71,151.2,Light,Sunny,Low,Delivery Van,Good,97,Low,14.787588,120.955311
+2026-05-07 12:21:04,TRK005,DRV020,South Hub,In Transit,194,52,61.2,9.36,223.8,Heavy,Rainy,Medium,Refrigerated Truck,Good,89,Medium,14.687245,121.022823
+2026-05-07 12:28:04,TRK016,DRV028,Airport Cargo Terminal,In Transit,283,61,43.4,7.62,278.4,Heavy,Sunny,High,Motorcycle Courier,Needs Maintenance,100,High,14.528719,120.995308
+2026-05-07 12:32:04,TRK001,DRV008,Central Depot,In Transit,252,44,49.6,9.63,343.6,Light,Rainy,High,Delivery Van,Good,93,Medium,14.645357,121.085476
+2026-05-07 12:37:04,TRK018,DRV020,North Hub,In Transit,129,54,74.2,6.47,143.3,Heavy,Rainy,Medium,Motorcycle Courier,Needs Maintenance,76,Medium,14.689606,121.117833
+2026-05-07 12:39:04,TRK011,DRV020,South Hub,In Transit,174,43,65.2,9.32,242.8,Light,Stormy,Medium,Motorcycle Courier,Good,80,Low,14.581978,121.185259
+2026-05-07 12:43:04,TRK001,DRV004,Airport Cargo Terminal,In Transit,109,45,78.2,11.66,145.3,Moderate,Sunny,Medium,Refrigerated Truck,Needs Maintenance,98,High,14.595259,121.185839
+2026-05-07 12:46:04,TRK020,DRV030,West Logistics Hub,In Transit,171,61,65.8,13.61,168.2,Light,Sunny,Low,Motorcycle Courier,Good,86,High,14.693743,120.985772
+2026-05-07 12:51:04,TRK004,DRV016,North Hub,In Transit,122,50,75.6,14.33,146.4,Moderate,Stormy,Medium,Motorcycle Courier,Good,86,Medium,14.654156,121.052667
+2026-05-07 12:55:04,TRK017,DRV003,Central Depot,In Transit,186,50,62.8,5.16,223.2,Heavy,Rainy,Medium,Motorcycle Courier,Needs Maintenance,80,Medium,14.50411,120.924067
+2026-05-07 12:55:04,TRK007,DRV005,East Distribution Center,In Transit,188,45,62.4,12.69,250.7,Light,Rainy,Medium,Delivery Van,Good,91,High,14.628996,121.079073
+2026-05-07 13:00:04,TRK008,DRV017,North Hub,In Transit,172,48,65.6,5.85,215,Heavy,Sunny,Medium,Refrigerated Truck,Good,81,Low,14.653667,121.104068
+2026-05-07 13:00:04,TRK007,DRV004,Central Depot,Delayed,27,35,94.6,5.85,46.3,Heavy,Stormy,High,Cargo Truck,Good,90,Medium,14.704658,121.040446
+2026-05-07 13:09:04,TRK006,DRV024,East Distribution Center,Delayed,97,35,80.6,6.87,166.3,Light,Stormy,High,Delivery Van,Good,100,Medium,14.527087,121.150591
+2026-05-07 13:15:04,TRK015,DRV005,Central Depot,In Transit,96,57,80.8,13.07,101.1,Light,Rainy,Medium,Refrigerated Truck,Good,71,Medium,14.741594,121.196619
+2026-05-07 13:15:04,TRK003,DRV016,East Distribution Center,In Transit,186,54,62.8,10.68,206.7,Light,Rainy,Medium,Cargo Truck,Good,77,Low,14.558926,121.185433
+2026-05-07 13:15:04,TRK002,DRV011,South Hub,Delayed,114,33,77.2,14.06,207.3,Moderate,Stormy,High,Delivery Van,Good,72,High,14.549626,120.900697
+2026-05-07 13:16:04,TRK020,DRV029,South Hub,In Transit,201,70,59.8,10.48,172.3,Moderate,Sunny,High,Motorcycle Courier,Critical,95,Low,14.635035,121.193131
+2026-05-07 13:22:04,TRK012,DRV009,South Hub,In Transit,35,66,93,8.22,31.8,Moderate,Stormy,Low,Delivery Van,Good,97,Low,14.568603,121.090309
+2026-05-07 13:23:04,TRK013,DRV001,Airport Cargo Terminal,In Transit,78,73,84.4,10.06,64.1,Light,Sunny,Low,Cargo Truck,Good,98,High,14.656163,121.032199
+2026-05-07 13:25:04,TRK003,DRV008,South Hub,In Transit,157,47,68.6,11.81,200.4,Moderate,Stormy,Medium,Motorcycle Courier,Good,82,Low,14.624065,120.936566
+2026-05-07 13:27:04,TRK002,DRV003,Airport Cargo Terminal,In Transit,117,71,76.6,13.17,98.9,Moderate,Stormy,Low,Cargo Truck,Critical,89,High,14.72616,121.073367
+2026-05-07 13:30:04,TRK001,DRV007,South Hub,In Transit,272,77,45.6,10.98,211.9,Moderate,Stormy,High,Motorcycle Courier,Critical,93,Low,14.674992,121.165303
+2026-05-07 13:36:04,TRK010,DRV021,East Distribution Center,In Transit,252,43,49.6,14.33,351.6,Heavy,Stormy,High,Motorcycle Courier,Needs Maintenance,87,Medium,14.583026,121.067451
+2026-05-07 13:40:04,TRK014,DRV005,Airport Cargo Terminal,In Transit,61,51,87.8,6.66,71.8,Light,Sunny,Medium,Cargo Truck,Needs Maintenance,83,Low,14.663973,121.029845
+2026-05-07 13:47:04,TRK008,DRV013,Central Depot,In Transit,131,69,73.8,5.6,113.9,Moderate,Rainy,Low,Cargo Truck,Good,78,Medium,14.781214,121.080988
+2026-05-07 13:50:04,TRK005,DRV027,Airport Cargo Terminal,In Transit,46,68,90.8,12.81,40.6,Moderate,Sunny,Low,Cargo Truck,Critical,82,Low,14.735459,121.120046
+2026-05-07 13:50:04,TRK009,DRV029,West Logistics Hub,In Transit,86,42,82.8,5.02,122.9,Moderate,Sunny,Medium,Refrigerated Truck,Needs Maintenance,89,Low,14.568879,120.935265
+2026-05-07 13:51:04,TRK005,DRV005,Central Depot,In Transit,77,55,84.6,9.39,84,Moderate,Stormy,Medium,Refrigerated Truck,Critical,94,High,14.76316,121.017734
+2026-05-07 13:58:04,TRK018,DRV015,Airport Cargo Terminal,In Transit,26,44,94.8,7.98,35.5,Light,Rainy,Medium,Refrigerated Truck,Needs Maintenance,92,High,14.581168,120.974638
+2026-05-07 13:59:04,TRK008,DRV029,Airport Cargo Terminal,In Transit,219,59,56.2,6.16,222.7,Light,Sunny,High,Delivery Van,Good,100,Low,14.734615,120.972021
+2026-05-07 14:00:04,TRK015,DRV025,East Distribution Center,In Transit,219,78,56.2,14.43,168.5,Moderate,Sunny,High,Motorcycle Courier,Good,71,Low,14.65401,121.196765
+2026-05-07 14:13:04,TRK008,DRV023,South Hub,In Transit,259,59,48.2,14.48,263.4,Moderate,Sunny,High,Delivery Van,Good,80,High,14.604646,120.933299
+2026-05-07 14:19:04,TRK014,DRV028,North Hub,In Transit,93,75,81.4,9.73,74.4,Light,Rainy,Low,Delivery Van,Critical,74,Medium,14.642252,120.92935
+2026-05-07 14:21:04,TRK016,DRV029,North Hub,In Transit,157,41,68.6,13.31,229.8,Heavy,Sunny,Medium,Cargo Truck,Good,83,Low,14.756709,121.056434
+2026-05-07 14:22:04,TRK018,DRV024,Central Depot,In Transit,276,73,44.8,10.55,226.8,Light,Stormy,High,Refrigerated Truck,Good,78,Low,14.693277,121.192274
+2026-05-07 14:27:04,TRK009,DRV003,South Hub,In Transit,240,71,52,7.24,202.8,Light,Stormy,High,Motorcycle Courier,Good,87,High,14.708806,120.946169
+2026-05-07 14:27:04,TRK016,DRV025,West Logistics Hub,Delayed,26,33,94.8,5.83,47.3,Light,Rainy,High,Refrigerated Truck,Critical,99,Medium,14.615815,121.190012
+2026-05-07 14:36:04,TRK004,DRV018,Central Depot,In Transit,36,44,92.8,7.01,49.1,Moderate,Stormy,Medium,Motorcycle Courier,Good,71,Medium,14.650024,121.135529
+2026-05-07 14:41:04,TRK003,DRV015,North Hub,In Transit,267,53,46.6,8.12,302.3,Heavy,Sunny,High,Cargo Truck,Needs Maintenance,94,Medium,14.78905,121.05571
+2026-05-07 14:42:04,TRK012,DRV029,Airport Cargo Terminal,In Transit,191,65,61.8,6.92,176.3,Heavy,Rainy,Low,Cargo Truck,Good,81,Medium,14.752632,121.08424
+2026-05-07 14:50:04,TRK010,DRV027,Airport Cargo Terminal,In Transit,97,72,80.6,13.98,80.8,Heavy,Rainy,Low,Refrigerated Truck,Good,75,Medium,14.575694,120.992331
+2026-05-07 14:55:04,TRK003,DRV022,Central Depot,In Transit,39,79,92.2,6.04,29.6,Light,Sunny,Low,Motorcycle Courier,Good,89,High,14.503243,121.147965
+2026-05-07 14:56:04,TRK004,DRV019,Central Depot,In Transit,146,49,70.8,13.38,178.8,Heavy,Sunny,Medium,Cargo Truck,Good,89,Medium,14.782157,121.019272
+2026-05-07 14:59:04,TRK019,DRV028,South Hub,In Transit,228,55,54.4,14.15,248.7,Heavy,Rainy,High,Cargo Truck,Critical,92,Low,14.628494,121.10655
+2026-05-07 15:01:04,TRK010,DRV024,East Distribution Center,In Transit,254,44,49.2,14.44,346.4,Heavy,Sunny,High,Refrigerated Truck,Good,90,Medium,14.6119,120.962711
+2026-05-07 15:01:04,TRK006,DRV015,West Logistics Hub,In Transit,82,80,83.6,14.77,61.5,Moderate,Sunny,Low,Delivery Van,Good,91,Medium,14.794884,121.092833
+2026-05-07 15:09:04,TRK003,DRV001,North Hub,Delayed,36,30,92.8,12.66,72,Heavy,Rainy,High,Motorcycle Courier,Good,82,Medium,14.726028,121.130677
+2026-05-07 15:10:04,TRK012,DRV018,Airport Cargo Terminal,In Transit,245,62,51,8.54,237.1,Heavy,Rainy,High,Cargo Truck,Good,99,Low,14.549724,121.167257
+2026-05-07 15:14:04,TRK015,DRV008,Airport Cargo Terminal,In Transit,62,69,87.6,7.26,53.9,Light,Sunny,Low,Refrigerated Truck,Good,82,Low,14.749709,121.141695
+2026-05-07 15:17:04,TRK019,DRV004,West Logistics Hub,Delayed,173,32,65.4,12.71,324.4,Light,Sunny,High,Refrigerated Truck,Good,70,Low,14.576007,121.196298
+2026-05-07 15:17:04,TRK004,DRV018,West Logistics Hub,In Transit,270,54,46,12.25,300,Heavy,Sunny,High,Refrigerated Truck,Good,91,High,14.521683,121.072736
+2026-05-07 15:19:04,TRK007,DRV009,Central Depot,In Transit,279,75,44.2,7.65,223.2,Light,Sunny,High,Delivery Van,Good,95,Medium,14.601168,121.171657
+2026-05-07 15:22:04,TRK002,DRV005,West Logistics Hub,In Transit,135,77,73,12.53,105.2,Moderate,Stormy,Low,Delivery Van,Needs Maintenance,91,High,14.74384,121.184175
+2026-05-07 15:22:04,TRK017,DRV011,South Hub,Delayed,129,33,74.2,7.6,234.5,Heavy,Sunny,High,Delivery Van,Good,71,High,14.723909,120.993472
+2026-05-07 15:24:04,TRK010,DRV015,West Logistics Hub,In Transit,234,42,53.2,7.98,334.3,Light,Stormy,High,Refrigerated Truck,Good,93,Medium,14.728311,121.185232
+2026-05-07 15:27:04,TRK007,DRV009,South Hub,In Transit,214,58,57.2,11.45,221.4,Moderate,Stormy,High,Refrigerated Truck,Good,99,Medium,14.516465,121.036543
+2026-05-07 15:36:04,TRK017,DRV012,East Distribution Center,In Transit,268,43,46.4,5.54,374,Moderate,Sunny,High,Cargo Truck,Good,71,Medium,14.700019,121.053291
+2026-05-07 15:38:04,TRK007,DRV002,East Distribution Center,In Transit,107,48,78.6,6.52,133.8,Heavy,Sunny,Medium,Cargo Truck,Good,77,Low,14.527981,121.189147
+2026-05-07 15:39:04,TRK008,DRV003,Airport Cargo Terminal,Delayed,255,38,49,10,402.6,Light,Rainy,High,Motorcycle Courier,Good,80,High,14.566195,120.941438
+2026-05-07 15:41:04,TRK013,DRV012,Central Depot,In Transit,167,80,66.6,12.45,125.2,Light,Stormy,Low,Cargo Truck,Good,87,Medium,14.512995,121.109802
+2026-05-07 15:43:04,TRK004,DRV022,Central Depot,In Transit,116,63,76.8,10.49,110.5,Light,Sunny,Low,Refrigerated Truck,Needs Maintenance,82,Medium,14.63754,120.911394
+2026-05-07 15:48:04,TRK006,DRV008,Airport Cargo Terminal,Delayed,184,35,63.2,12.29,315.4,Light,Stormy,High,Refrigerated Truck,Good,72,Medium,14.781668,121.168196
+2026-05-07 15:48:04,TRK009,DRV005,East Distribution Center,Delivered,5,0,99,14.66,0,Light,Sunny,High,Cargo Truck,Needs Maintenance,100,High,14.5816,120.901914
+2026-05-07 15:50:04,TRK013,DRV013,North Hub,In Transit,147,47,70.6,12.82,187.7,Light,Rainy,Medium,Delivery Van,Needs Maintenance,71,Medium,14.676309,120.933709
+2026-05-07 15:51:04,TRK016,DRV009,Airport Cargo Terminal,Delayed,153,39,69.4,14.48,235.4,Light,Sunny,High,Refrigerated Truck,Good,85,Medium,14.760885,120.956833
+2026-05-07 15:52:04,TRK019,DRV015,East Distribution Center,In Transit,162,77,67.6,13.93,126.2,Heavy,Stormy,Low,Refrigerated Truck,Critical,77,High,14.756189,121.031745
+2026-05-07 15:52:04,TRK017,DRV007,West Logistics Hub,In Transit,29,50,94.2,11.06,34.8,Moderate,Stormy,Medium,Cargo Truck,Good,86,Medium,14.732346,120.94033
+2026-05-07 15:59:04,TRK003,DRV013,West Logistics Hub,In Transit,194,77,61.2,5.44,151.2,Light,Rainy,Low,Motorcycle Courier,Good,83,Low,14.787937,120.914608
+2026-05-07 16:02:04,TRK011,DRV007,North Hub,In Transit,60,43,88,13.14,83.7,Moderate,Sunny,Medium,Delivery Van,Good,75,Medium,14.606787,120.944552
+2026-05-07 16:10:04,TRK009,DRV002,East Distribution Center,In Transit,59,44,88.2,14.47,80.5,Light,Rainy,Medium,Refrigerated Truck,Critical,98,Medium,14.736642,120.952126
+2026-05-07 16:10:04,TRK011,DRV017,Central Depot,Delayed,22,36,95.6,12.55,36.7,Heavy,Stormy,High,Delivery Van,Good,76,High,14.651113,121.163525
+2026-05-07 16:12:04,TRK008,DRV012,Central Depot,Delayed,109,37,78.2,11.74,176.8,Light,Rainy,High,Motorcycle Courier,Good,93,Medium,14.538904,120.976939
+2026-05-07 16:14:04,TRK012,DRV009,East Distribution Center,In Transit,183,72,63.4,12.72,152.5,Moderate,Stormy,Low,Delivery Van,Good,95,Medium,14.668598,121.003776
+2026-05-07 16:17:04,TRK007,DRV019,South Hub,Delivered,14,0,97.2,12.52,0,Light,Sunny,High,Motorcycle Courier,Good,89,High,14.722438,121.071945
+2026-05-07 16:17:04,TRK012,DRV002,South Hub,Delayed,256,37,48.8,11.04,415.1,Heavy,Stormy,High,Motorcycle Courier,Good,75,Low,14.767444,120.900876
+2026-05-07 16:20:04,TRK020,DRV028,Central Depot,In Transit,174,66,65.2,13.68,158.2,Heavy,Sunny,Low,Delivery Van,Good,86,Medium,14.753251,121.141701
+2026-05-07 16:22:04,TRK002,DRV015,South Hub,In Transit,172,73,65.6,7.42,141.4,Heavy,Sunny,Low,Refrigerated Truck,Good,95,Medium,14.597104,121.027631
+2026-05-07 16:24:04,TRK002,DRV011,West Logistics Hub,Delayed,150,34,70,14.15,264.7,Moderate,Rainy,High,Cargo Truck,Good,93,Medium,14.7534,121.029391
+2026-05-07 16:27:04,TRK012,DRV002,South Hub,In Transit,197,66,60.6,13.54,179.1,Moderate,Sunny,Low,Refrigerated Truck,Good,70,Low,14.574088,121.157894
+2026-05-07 16:33:04,TRK019,DRV010,Airport Cargo Terminal,In Transit,68,58,86.4,6.33,70.3,Moderate,Stormy,Medium,Refrigerated Truck,Good,89,Medium,14.740793,121.037456
+2026-05-07 16:35:04,TRK007,DRV021,South Hub,In Transit,67,75,86.6,13.71,53.6,Heavy,Sunny,Low,Motorcycle Courier,Needs Maintenance,84,High,14.561464,121.163349
+2026-05-07 16:35:04,TRK012,DRV016,West Logistics Hub,Delayed,182,30,63.6,8.84,364,Heavy,Stormy,High,Refrigerated Truck,Good,95,Medium,14.548911,121.135862
+2026-05-07 16:37:04,TRK009,DRV014,South Hub,In Transit,240,79,52,8.02,182.3,Moderate,Stormy,High,Cargo Truck,Good,89,Medium,14.569075,120.913369
+2026-05-07 16:37:04,TRK004,DRV005,Airport Cargo Terminal,In Transit,38,70,92.4,8.6,32.6,Moderate,Sunny,Low,Delivery Van,Needs Maintenance,99,High,14.594503,121.137423
+2026-05-07 16:39:04,TRK019,DRV023,South Hub,In Transit,159,72,68.2,10.07,132.5,Heavy,Rainy,Low,Cargo Truck,Good,76,High,14.548228,121.14539
+2026-05-07 16:43:04,TRK017,DRV024,Central Depot,In Transit,58,68,88.4,6.31,51.2,Moderate,Sunny,Low,Delivery Van,Good,76,High,14.648064,121.110678
+2026-05-07 16:45:04,TRK010,DRV010,North Hub,In Transit,243,47,51.4,13.63,310.2,Light,Sunny,High,Cargo Truck,Good,89,Medium,14.608113,121.081452
+2026-05-07 16:46:04,TRK014,DRV008,Airport Cargo Terminal,In Transit,208,66,58.4,13.18,189.1,Light,Rainy,High,Refrigerated Truck,Good,93,Medium,14.659019,121.040394
+2026-05-07 16:49:04,TRK018,DRV005,East Distribution Center,Delayed,157,33,68.6,7.67,285.5,Light,Rainy,High,Cargo Truck,Needs Maintenance,94,Low,14.766704,120.94819
+2026-05-07 16:50:04,TRK017,DRV014,West Logistics Hub,In Transit,72,55,85.6,8.77,78.5,Light,Rainy,Medium,Cargo Truck,Needs Maintenance,94,Low,14.706335,121.053497
+2026-05-07 16:50:04,TRK004,DRV025,South Hub,Delayed,214,35,57.2,7.44,366.9,Moderate,Rainy,High,Cargo Truck,Good,94,Low,14.516132,121.100807
+2026-05-07 16:50:04,TRK002,DRV005,South Hub,In Transit,41,70,91.8,12.06,35.1,Light,Sunny,Low,Refrigerated Truck,Good,74,Medium,14.635071,120.976425
+2026-05-07 16:53:04,TRK011,DRV013,West Logistics Hub,Delayed,65,35,87,6.33,111.4,Light,Sunny,High,Refrigerated Truck,Good,89,Medium,14.596843,120.977432
+2026-05-07 16:54:04,TRK010,DRV005,West Logistics Hub,In Transit,36,71,92.8,14.84,30.4,Light,Stormy,Low,Cargo Truck,Good,72,High,14.766521,121.080883
+2026-05-07 16:58:04,TRK019,DRV001,Airport Cargo Terminal,In Transit,34,59,93.2,6.15,34.6,Light,Stormy,Medium,Motorcycle Courier,Good,72,Medium,14.635522,121.006419
+2026-05-07 17:02:04,TRK013,DRV018,West Logistics Hub,In Transit,212,44,57.6,12.33,289.1,Heavy,Sunny,High,Cargo Truck,Good,87,High,14.564053,121.051756
+2026-05-07 17:02:04,TRK015,DRV011,Central Depot,In Transit,226,41,54.8,10.69,330.7,Light,Rainy,High,Refrigerated Truck,Needs Maintenance,89,Low,14.755537,120.915772
+2026-05-07 17:03:04,TRK008,DRV016,West Logistics Hub,In Transit,176,52,64.8,7.88,203.1,Moderate,Sunny,Medium,Delivery Van,Good,91,Medium,14.62573,121.07979
+2026-05-07 17:06:04,TRK007,DRV001,North Hub,Delivered,0,0,100,12.19,0,Light,Stormy,High,Refrigerated Truck,Good,98,Medium,14.60465,121.012447
+2026-05-07 17:07:04,TRK013,DRV017,North Hub,In Transit,77,74,84.6,12.62,62.4,Light,Sunny,Low,Cargo Truck,Needs Maintenance,83,Medium,14.554802,120.94188
+2026-05-07 17:07:04,TRK008,DRV021,Central Depot,In Transit,105,53,79,10.28,118.9,Moderate,Rainy,Medium,Delivery Van,Needs Maintenance,92,High,14.785936,121.115774
+2026-05-07 17:08:04,TRK019,DRV009,South Hub,In Transit,235,69,53,5.67,204.3,Light,Stormy,High,Delivery Van,Good,71,Medium,14.630799,121.078215
+2026-05-07 17:09:04,TRK009,DRV019,East Distribution Center,In Transit,92,51,81.6,11.76,108.2,Moderate,Sunny,Medium,Cargo Truck,Good,88,Medium,14.633574,121.136641
+2026-05-07 17:10:04,TRK019,DRV007,Airport Cargo Terminal,In Transit,238,74,52.4,8.77,193,Moderate,Stormy,High,Refrigerated Truck,Needs Maintenance,75,Low,14.659785,120.972741
+2026-05-07 17:16:04,TRK014,DRV023,West Logistics Hub,In Transit,214,78,57.2,11.63,164.6,Light,Stormy,High,Cargo Truck,Good,87,High,14.577008,121.099588
+2026-05-07 17:17:04,TRK020,DRV025,East Distribution Center,Delivered,15,0,97,10.47,0,Light,Stormy,High,Cargo Truck,Good,73,Medium,14.664515,121.163777
+2026-05-07 17:21:04,TRK001,DRV004,Central Depot,In Transit,223,71,55.4,6.88,188.5,Light,Sunny,High,Motorcycle Courier,Good,94,Medium,14.666525,121.119921
+2026-05-07 17:25:04,TRK010,DRV028,Airport Cargo Terminal,In Transit,174,80,65.2,6.71,130.5,Heavy,Rainy,Low,Motorcycle Courier,Good,89,Medium,14.677724,120.913935
+2026-05-07 17:26:04,TRK004,DRV002,East Distribution Center,In Transit,81,69,83.8,13.92,70.4,Light,Sunny,Low,Motorcycle Courier,Needs Maintenance,98,Medium,14.618343,121.037834
+2026-05-07 17:27:04,TRK006,DRV011,North Hub,In Transit,283,62,43.4,13.74,273.9,Heavy,Rainy,High,Delivery Van,Needs Maintenance,78,Medium,14.510502,121.136212
+2026-05-07 17:29:04,TRK013,DRV019,West Logistics Hub,Delayed,180,37,64,14.47,291.9,Moderate,Rainy,High,Refrigerated Truck,Good,84,High,14.549164,121.092846
+2026-05-07 17:31:04,TRK015,DRV003,Central Depot,Delayed,221,30,55.8,13.24,442,Moderate,Stormy,High,Cargo Truck,Good,97,Medium,14.638934,120.983537
+2026-05-07 17:33:04,TRK017,DRV012,West Logistics Hub,In Transit,195,60,61,14.72,195,Light,Sunny,Low,Refrigerated Truck,Needs Maintenance,95,Low,14.747939,121.067307
+2026-05-07 17:36:04,TRK004,DRV024,South Hub,In Transit,157,47,68.6,5.59,200.4,Light,Rainy,Medium,Cargo Truck,Good,97,Low,14.747515,121.049477
+2026-05-07 17:39:04,TRK020,DRV024,South Hub,In Transit,162,62,67.6,11.51,156.8,Heavy,Sunny,Low,Motorcycle Courier,Good,88,High,14.746192,121.087782
+2026-05-07 17:40:04,TRK013,DRV013,Central Depot,In Transit,150,45,70,5.34,200,Moderate,Sunny,Medium,Delivery Van,Good,100,Low,14.627652,121.069625
+2026-05-07 17:42:04,TRK011,DRV002,East Distribution Center,In Transit,57,63,88.6,6.47,54.3,Heavy,Sunny,Low,Cargo Truck,Good,87,Low,14.580569,120.930293
+2026-05-07 17:43:04,TRK007,DRV010,West Logistics Hub,In Transit,186,67,62.8,6.13,166.6,Light,Sunny,Low,Refrigerated Truck,Good,97,Medium,14.683113,121.150492
+2026-05-07 17:48:04,TRK014,DRV026,Airport Cargo Terminal,Delayed,161,33,67.8,5.52,292.7,Light,Sunny,High,Delivery Van,Good,98,High,14.745138,121.063929
+2026-05-07 17:55:04,TRK018,DRV013,North Hub,In Transit,257,56,48.6,11.01,275.4,Heavy,Rainy,High,Cargo Truck,Good,70,Medium,14.591657,121.019094
+2026-05-07 17:58:04,TRK018,DRV009,Central Depot,Delivered,7,0,98.6,6.48,0,Light,Stormy,High,Delivery Van,Needs Maintenance,87,Medium,14.658991,121.103518
+2026-05-07 18:00:04,TRK015,DRV011,East Distribution Center,In Transit,117,74,76.6,9.1,94.9,Moderate,Stormy,Low,Delivery Van,Good,75,Low,14.690853,121.135695
+2026-05-07 18:03:04,TRK018,DRV023,Airport Cargo Terminal,In Transit,297,64,40.6,7.42,278.4,Moderate,Sunny,High,Refrigerated Truck,Good,85,Medium,14.745167,121.06656
+2026-05-07 18:05:04,TRK020,DRV030,North Hub,In Transit,136,76,72.8,9.66,107.4,Light,Rainy,Low,Delivery Van,Good,72,Medium,14.72612,120.96465
+2026-05-07 18:07:04,TRK014,DRV023,South Hub,Delivered,6,0,98.8,11.43,0,Moderate,Rainy,High,Motorcycle Courier,Good,92,High,14.754438,120.936833
+2026-05-07 18:09:04,TRK017,DRV025,Airport Cargo Terminal,In Transit,231,80,53.8,14.26,173.2,Heavy,Stormy,High,Motorcycle Courier,Good,97,Medium,14.67999,121.045694
+2026-05-07 18:12:04,TRK017,DRV015,East Distribution Center,In Transit,104,73,79.2,7.95,85.5,Heavy,Sunny,Low,Refrigerated Truck,Good,71,Medium,14.75684,121.007031
+2026-05-07 18:12:04,TRK006,DRV007,North Hub,In Transit,122,40,75.6,11.04,183,Heavy,Sunny,Medium,Motorcycle Courier,Good,70,Medium,14.556759,121.116115
+2026-05-07 18:20:04,TRK014,DRV023,North Hub,In Transit,189,69,62.2,7.81,164.3,Light,Sunny,Low,Motorcycle Courier,Needs Maintenance,82,Medium,14.581405,121.148621
+2026-05-07 18:20:04,TRK016,DRV027,West Logistics Hub,In Transit,154,58,69.2,14.9,159.3,Moderate,Stormy,Medium,Cargo Truck,Good,82,Low,14.500133,121.170415
+2026-05-07 18:20:04,TRK008,DRV001,Airport Cargo Terminal,Delayed,20,37,96,11.06,32.4,Moderate,Sunny,High,Delivery Van,Critical,100,Medium,14.507495,121.116218
+2026-05-07 18:21:04,TRK005,DRV029,West Logistics Hub,Delayed,182,31,63.6,6.37,352.3,Heavy,Sunny,High,Cargo Truck,Good,90,Medium,14.505758,120.977944
+2026-05-07 18:26:04,TRK010,DRV015,East Distribution Center,In Transit,121,46,75.8,9.96,157.8,Moderate,Rainy,Medium,Cargo Truck,Good,99,Medium,14.500812,121.154984
+2026-05-07 18:30:04,TRK012,DRV011,North Hub,In Transit,273,48,45.4,12.93,341.2,Heavy,Sunny,High,Delivery Van,Good,75,Low,14.686703,121.194353
+2026-05-07 18:31:04,TRK012,DRV022,Central Depot,In Transit,201,55,59.8,5.56,219.3,Light,Stormy,High,Refrigerated Truck,Good,99,Medium,14.647788,120.903406
+2026-05-07 18:34:04,TRK005,DRV005,Airport Cargo Terminal,Delivered,7,0,98.6,11.25,0,Moderate,Stormy,High,Cargo Truck,Good,85,Medium,14.790358,120.988633
+2026-05-07 18:38:04,TRK008,DRV027,South Hub,In Transit,276,59,44.8,7.81,280.7,Heavy,Sunny,High,Refrigerated Truck,Good,84,Medium,14.647755,120.958573
+2026-05-07 18:41:04,TRK002,DRV020,Airport Cargo Terminal,In Transit,29,71,94.2,12.69,24.5,Light,Rainy,Low,Delivery Van,Needs Maintenance,74,High,14.738942,121.037804
+2026-05-07 18:43:04,TRK013,DRV001,Central Depot,In Transit,95,68,81,11.54,83.8,Light,Sunny,Low,Cargo Truck,Good,87,Medium,14.753439,120.923882
+2026-05-07 18:45:04,TRK020,DRV017,Airport Cargo Terminal,Delayed,67,34,86.6,13.39,118.2,Heavy,Rainy,High,Delivery Van,Good,86,Low,14.659677,120.950501
+2026-05-07 18:48:04,TRK017,DRV008,West Logistics Hub,Delayed,122,35,75.6,13.71,209.1,Moderate,Rainy,High,Refrigerated Truck,Good,78,Medium,14.515591,121.062389
+2026-05-07 18:52:04,TRK006,DRV022,Airport Cargo Terminal,In Transit,191,80,61.8,8.32,143.2,Moderate,Stormy,Low,Cargo Truck,Good,78,Low,14.58484,121.025575
+2026-05-07 18:54:04,TRK001,DRV023,North Hub,In Transit,152,46,69.6,10.43,198.3,Moderate,Rainy,Medium,Refrigerated Truck,Needs Maintenance,92,Low,14.659557,120.919986
+2026-05-07 18:57:04,TRK007,DRV011,North Hub,In Transit,77,42,84.6,11.76,110,Moderate,Rainy,Medium,Cargo Truck,Good,99,Medium,14.542532,120.982362
+2026-05-07 19:00:04,TRK016,DRV025,East Distribution Center,Delayed,72,30,85.6,12.92,144,Moderate,Sunny,High,Cargo Truck,Good,91,Medium,14.752998,121.045528
+2026-05-07 19:01:04,TRK003,DRV028,West Logistics Hub,In Transit,57,78,88.6,6.61,43.8,Moderate,Rainy,Low,Cargo Truck,Good,71,Medium,14.509798,121.042679
+2026-05-07 19:04:04,TRK008,DRV020,North Hub,In Transit,242,44,51.6,10.94,330,Moderate,Rainy,High,Delivery Van,Needs Maintenance,71,Medium,14.700572,121.103601
+2026-05-07 19:08:04,TRK003,DRV024,West Logistics Hub,In Transit,147,50,70.6,11.61,176.4,Heavy,Stormy,Medium,Delivery Van,Good,100,Medium,14.588961,121.004911
+2026-05-07 19:10:04,TRK011,DRV015,East Distribution Center,In Transit,100,71,80,13.78,84.5,Moderate,Rainy,Low,Cargo Truck,Good,86,Medium,14.53491,121.145235
+2026-05-07 19:12:04,TRK007,DRV024,East Distribution Center,Delayed,64,30,87.2,12.89,128,Heavy,Stormy,High,Motorcycle Courier,Good,70,Low,14.509904,121.186181
+2026-05-07 19:15:04,TRK010,DRV022,Airport Cargo Terminal,In Transit,119,47,76.2,12.58,151.9,Heavy,Sunny,Medium,Delivery Van,Needs Maintenance,84,Low,14.790663,121.124896
+2026-05-07 19:18:04,TRK016,DRV020,Central Depot,In Transit,127,62,74.6,14.73,122.9,Light,Stormy,Low,Motorcycle Courier,Good,96,Low,14.610315,120.979561
+2026-05-07 19:19:04,TRK012,DRV014,West Logistics Hub,In Transit,241,64,51.8,13.14,225.9,Light,Stormy,High,Cargo Truck,Good,95,Low,14.595693,121.153463
+2026-05-07 19:20:04,TRK020,DRV027,East Distribution Center,In Transit,52,52,89.6,10.5,60,Light,Stormy,Medium,Delivery Van,Needs Maintenance,76,Low,14.527362,121.048326
+2026-05-07 19:21:04,TRK006,DRV029,Central Depot,Delayed,237,35,52.6,10,406.3,Light,Sunny,High,Refrigerated Truck,Good,91,Low,14.688522,121.031595
+2026-05-07 19:25:04,TRK016,DRV029,Airport Cargo Terminal,Delayed,160,30,68,5.59,320,Light,Stormy,High,Cargo Truck,Good,97,Low,14.548798,121.12031
+2026-05-07 19:28:04,TRK014,DRV018,North Hub,Delayed,52,31,89.6,6.73,100.6,Light,Rainy,High,Cargo Truck,Good,84,High,14.704979,121.082999
+2026-05-07 19:30:04,TRK012,DRV010,Central Depot,In Transit,206,45,58.8,14.58,274.7,Light,Rainy,High,Motorcycle Courier,Good,71,Medium,14.540095,121.033158
+2026-05-07 19:33:04,TRK019,DRV011,South Hub,In Transit,60,72,88,8.42,50,Light,Stormy,Low,Cargo Truck,Good,85,High,14.679056,121.178455
+2026-05-07 19:35:04,TRK020,DRV022,Central Depot,Delivered,6,0,98.8,10.85,0,Heavy,Sunny,High,Motorcycle Courier,Good,97,Low,14.780419,120.975264
+2026-05-07 19:37:04,TRK018,DRV011,West Logistics Hub,In Transit,266,41,46.8,8.12,389.3,Light,Stormy,High,Refrigerated Truck,Good,93,Low,14.607001,121.127245
+2026-05-07 19:40:04,TRK011,DRV009,East Distribution Center,Delayed,34,30,93.2,12.51,68,Moderate,Stormy,High,Cargo Truck,Needs Maintenance,91,High,14.514428,121.134454
+2026-05-07 19:40:04,TRK007,DRV011,West Logistics Hub,In Transit,153,67,69.4,14.24,137,Light,Sunny,Low,Refrigerated Truck,Good,80,Medium,14.782473,121.058914
+2026-05-07 19:41:04,TRK009,DRV021,South Hub,In Transit,29,73,94.2,5.99,23.8,Heavy,Rainy,Low,Cargo Truck,Needs Maintenance,72,Medium,14.635037,121.07378
+2026-05-07 19:42:04,TRK013,DRV021,East Distribution Center,In Transit,225,40,55,9.32,337.5,Moderate,Sunny,High,Motorcycle Courier,Good,86,Medium,14.778425,120.967385
+2026-05-07 19:58:04,TRK010,DRV027,West Logistics Hub,In Transit,63,67,87.4,6.51,56.4,Moderate,Sunny,Low,Refrigerated Truck,Good,94,High,14.782151,121.09463
+2026-05-07 19:59:04,TRK010,DRV022,East Distribution Center,In Transit,289,60,42.2,6.63,289,Heavy,Rainy,High,Delivery Van,Good,88,Medium,14.650941,121.156947
+2026-05-07 20:03:04,TRK008,DRV022,West Logistics Hub,Delayed,34,32,93.2,11.32,63.8,Moderate,Stormy,High,Motorcycle Courier,Good,95,Medium,14.673794,121.1667
+2026-05-07 20:12:04,TRK013,DRV003,North Hub,In Transit,152,74,69.6,13.1,123.2,Heavy,Sunny,Low,Cargo Truck,Good,99,Medium,14.673135,121.167198
+2026-05-07 20:17:04,TRK019,DRV002,West Logistics Hub,Delayed,270,32,46,7.03,506.2,Moderate,Rainy,High,Delivery Van,Good,83,High,14.616348,121.141061
+2026-05-07 20:20:04,TRK008,DRV028,Central Depot,In Transit,58,77,88.4,11.99,45.2,Heavy,Sunny,Low,Delivery Van,Needs Maintenance,80,Low,14.571607,121.179027
+2026-05-07 20:20:04,TRK015,DRV021,North Hub,In Transit,291,40,41.8,9.86,436.5,Light,Rainy,High,Motorcycle Courier,Good,73,Low,14.780331,121.005487
+2026-05-07 20:22:04,TRK002,DRV009,West Logistics Hub,Delivered,19,0,96.2,6.03,0,Heavy,Rainy,High,Refrigerated Truck,Good,92,Low,14.56741,120.954003
+2026-05-07 20:24:04,TRK016,DRV017,West Logistics Hub,Delivered,3,0,99.4,5.07,0,Light,Stormy,High,Refrigerated Truck,Good,86,Medium,14.581343,121.128098
+2026-05-07 20:25:04,TRK005,DRV027,North Hub,Delayed,96,34,80.8,5.84,169.4,Light,Stormy,High,Motorcycle Courier,Needs Maintenance,83,Medium,14.681651,120.974139
+2026-05-07 20:26:04,TRK017,DRV015,Airport Cargo Terminal,In Transit,79,53,84.2,13.49,89.4,Light,Rainy,Medium,Motorcycle Courier,Needs Maintenance,100,Medium,14.741968,121.097635
+2026-05-07 20:33:04,TRK019,DRV003,Airport Cargo Terminal,Delayed,39,33,92.2,8.79,70.9,Moderate,Rainy,High,Cargo Truck,Good,89,High,14.513596,121.004983
+2026-05-07 20:45:04,TRK005,DRV024,West Logistics Hub,Delayed,196,38,60.8,10.32,309.5,Heavy,Rainy,High,Refrigerated Truck,Needs Maintenance,71,Medium,14.72166,120.909733
+2026-05-07 20:46:04,TRK008,DRV017,Central Depot,In Transit,286,71,42.8,11.28,241.7,Moderate,Sunny,High,Motorcycle Courier,Needs Maintenance,96,Low,14.580706,121.055279
+2026-05-07 20:47:04,TRK010,DRV023,North Hub,Delayed,138,31,72.4,13.48,267.1,Moderate,Sunny,High,Motorcycle Courier,Critical,73,Medium,14.654988,120.98538
+2026-05-07 20:48:04,TRK009,DRV030,South Hub,In Transit,83,68,83.4,11.27,73.2,Light,Sunny,Low,Delivery Van,Good,73,Medium,14.500196,121.161201
+2026-05-07 20:52:04,TRK005,DRV015,East Distribution Center,In Transit,270,72,46,13.22,225,Heavy,Stormy,High,Motorcycle Courier,Needs Maintenance,75,Medium,14.724063,121.114647
+2026-05-07 20:55:04,TRK004,DRV007,North Hub,In Transit,163,48,67.4,7.15,203.8,Moderate,Sunny,Medium,Delivery Van,Critical,73,Medium,14.717718,121.085175
+2026-05-07 20:57:04,TRK016,DRV002,Central Depot,In Transit,60,79,88,8.33,45.6,Moderate,Rainy,Low,Motorcycle Courier,Needs Maintenance,95,Medium,14.679129,121.078441
+2026-05-07 21:02:04,TRK003,DRV023,West Logistics Hub,In Transit,122,45,75.6,5.42,162.7,Light,Sunny,Medium,Motorcycle Courier,Good,73,Medium,14.597747,120.938332
+2026-05-07 21:09:04,TRK015,DRV025,South Hub,In Transit,157,45,68.6,7.35,209.3,Heavy,Rainy,Medium,Refrigerated Truck,Good,85,High,14.699474,121.138635
+2026-05-07 21:11:04,TRK011,DRV022,East Distribution Center,Delayed,48,36,90.4,14.97,80,Light,Stormy,High,Cargo Truck,Critical,78,Low,14.544599,121.024387
+2026-05-07 21:13:04,TRK016,DRV006,West Logistics Hub,In Transit,239,64,52.2,8.1,224.1,Heavy,Rainy,High,Motorcycle Courier,Critical,85,Low,14.539515,121.159589
+2026-05-07 21:14:04,TRK012,DRV016,Airport Cargo Terminal,Delayed,187,38,62.6,7.72,295.3,Moderate,Rainy,High,Refrigerated Truck,Good,74,Medium,14.661202,120.957587
+2026-05-07 21:18:04,TRK008,DRV005,North Hub,In Transit,248,71,50.4,12.94,209.6,Moderate,Stormy,High,Refrigerated Truck,Good,90,High,14.723554,120.922932
+2026-05-07 21:18:04,TRK004,DRV029,South Hub,In Transit,76,71,84.8,11.59,64.2,Light,Sunny,Low,Motorcycle Courier,Good,100,Medium,14.796526,121.193184
+2026-05-07 21:19:04,TRK016,DRV012,North Hub,In Transit,151,64,69.8,14.95,141.6,Heavy,Rainy,Low,Cargo Truck,Good,94,Low,14.738018,121.197164
+2026-05-07 21:19:04,TRK006,DRV004,Central Depot,Delayed,258,33,48.4,9.32,469.1,Light,Rainy,High,Motorcycle Courier,Good,77,Low,14.714982,121.007598
+2026-05-07 21:23:04,TRK012,DRV001,North Hub,Delayed,183,32,63.4,11.01,343.1,Moderate,Rainy,High,Motorcycle Courier,Good,92,Medium,14.749881,121.19573
+2026-05-07 21:24:04,TRK002,DRV002,East Distribution Center,In Transit,46,68,90.8,11.43,40.6,Moderate,Sunny,Low,Refrigerated Truck,Good,89,Low,14.568154,121.151112
+2026-05-07 21:26:04,TRK004,DRV028,North Hub,In Transit,159,67,68.2,6.83,142.4,Moderate,Rainy,Low,Refrigerated Truck,Good,93,Low,14.555581,120.983593
+2026-05-07 21:28:04,TRK003,DRV011,West Logistics Hub,In Transit,212,78,57.6,11.92,163.1,Moderate,Stormy,High,Delivery Van,Good,94,High,14.718752,121.095687
+2026-05-07 21:32:04,TRK012,DRV012,East Distribution Center,In Transit,261,74,47.8,14.76,211.6,Moderate,Rainy,High,Delivery Van,Good,99,Medium,14.662191,121.091229
+2026-05-07 21:37:04,TRK020,DRV015,West Logistics Hub,In Transit,207,72,58.6,6.37,172.5,Light,Stormy,High,Refrigerated Truck,Good,91,Medium,14.721048,121.050312
+2026-05-07 21:40:04,TRK016,DRV001,North Hub,Delivered,11,0,97.8,6.87,0,Heavy,Rainy,High,Motorcycle Courier,Critical,91,High,14.686356,120.936224
+2026-05-07 21:41:04,TRK007,DRV029,South Hub,In Transit,86,55,82.8,9.23,93.8,Moderate,Sunny,Medium,Delivery Van,Good,75,Medium,14.681,121.140505
+2026-05-07 21:43:04,TRK001,DRV003,South Hub,In Transit,280,71,44,11.71,236.6,Heavy,Rainy,High,Motorcycle Courier,Critical,95,Low,14.779005,120.921125
+2026-05-07 21:46:04,TRK014,DRV020,Airport Cargo Terminal,In Transit,24,50,95.2,12.33,28.8,Heavy,Rainy,Medium,Refrigerated Truck,Good,95,Medium,14.664009,121.170724
+2026-05-07 21:53:04,TRK019,DRV006,West Logistics Hub,In Transit,170,42,66,13.5,242.9,Heavy,Rainy,Medium,Refrigerated Truck,Good,94,Medium,14.585362,121.03291
+2026-05-07 21:54:04,TRK007,DRV003,East Distribution Center,In Transit,82,64,83.6,10.36,76.9,Light,Sunny,Low,Delivery Van,Needs Maintenance,70,Medium,14.592942,120.974987
+2026-05-07 21:58:04,TRK008,DRV018,East Distribution Center,Delayed,267,31,46.6,10.07,516.8,Light,Stormy,High,Cargo Truck,Good,72,Low,14.60893,121.169156
+2026-05-07 21:59:04,TRK003,DRV010,Central Depot,In Transit,232,69,53.6,6.15,201.7,Moderate,Sunny,High,Delivery Van,Good,100,Low,14.607326,120.91917
+2026-05-07 22:05:04,TRK009,DRV028,North Hub,In Transit,267,63,46.6,11.38,254.3,Heavy,Stormy,High,Refrigerated Truck,Good,92,Medium,14.593295,120.997555
+2026-05-07 22:08:04,TRK006,DRV030,South Hub,In Transit,86,79,82.8,12.39,65.3,Heavy,Stormy,Low,Motorcycle Courier,Good,93,Medium,14.687399,120.924349
+2026-05-07 22:11:04,TRK018,DRV017,North Hub,Delayed,278,39,44.4,12.76,427.7,Moderate,Sunny,High,Refrigerated Truck,Good,84,High,14.625955,121.049069
+2026-05-07 22:12:04,TRK016,DRV018,Airport Cargo Terminal,In Transit,29,74,94.2,13.86,23.5,Heavy,Sunny,Low,Delivery Van,Good,71,Low,14.558031,121.092451
+2026-05-07 22:12:04,TRK003,DRV020,Airport Cargo Terminal,In Transit,98,43,80.4,6.39,136.7,Moderate,Rainy,Medium,Refrigerated Truck,Good,98,Medium,14.776658,120.942598
+2026-05-07 22:16:04,TRK005,DRV001,Central Depot,Delayed,125,31,75,12.62,241.9,Heavy,Sunny,High,Delivery Van,Good,95,Medium,14.795695,120.972617
+2026-05-07 22:17:04,TRK002,DRV024,Airport Cargo Terminal,In Transit,141,65,71.8,9.23,130.2,Light,Rainy,Low,Cargo Truck,Good,99,Low,14.61412,121.19304
+2026-05-07 22:26:04,TRK019,DRV022,North Hub,In Transit,38,57,92.4,10.34,40,Moderate,Sunny,Medium,Delivery Van,Good,75,Low,14.536168,121.170736
+2026-05-07 22:26:04,TRK005,DRV013,South Hub,Delivered,15,0,97,12.54,0,Light,Rainy,High,Motorcycle Courier,Good,80,Medium,14.719149,121.094314
+2026-05-07 22:26:04,TRK016,DRV008,East Distribution Center,In Transit,207,79,58.6,7.73,157.2,Heavy,Rainy,High,Delivery Van,Critical,81,Medium,14.549465,120.971997
+2026-05-07 22:29:04,TRK012,DRV008,East Distribution Center,In Transit,221,67,55.8,13.34,197.9,Moderate,Rainy,High,Cargo Truck,Good,93,Medium,14.786061,121.164485
+2026-05-07 22:32:04,TRK004,DRV024,North Hub,In Transit,195,80,61,8.71,146.2,Heavy,Stormy,Low,Delivery Van,Good,74,Medium,14.65455,121.197086
+2026-05-07 22:34:04,TRK006,DRV014,East Distribution Center,In Transit,56,74,88.8,6.04,45.4,Moderate,Stormy,Low,Motorcycle Courier,Good,92,Medium,14.762279,121.053033
+2026-05-07 22:41:04,TRK015,DRV004,Airport Cargo Terminal,In Transit,274,42,45.2,7.68,391.4,Moderate,Rainy,High,Refrigerated Truck,Good,74,Low,14.728048,120.94617
+2026-05-07 22:43:04,TRK015,DRV001,South Hub,Delivered,7,0,98.6,11.93,0,Light,Sunny,High,Delivery Van,Good,70,Medium,14.689719,120.938498
+2026-05-07 22:43:04,TRK004,DRV014,East Distribution Center,In Transit,284,50,43.2,13.19,340.8,Heavy,Rainy,High,Delivery Van,Good,78,Low,14.502095,121.021044
+2026-05-07 22:46:04,TRK001,DRV001,Central Depot,In Transit,120,42,76,11.92,171.4,Moderate,Stormy,Medium,Delivery Van,Needs Maintenance,76,Medium,14.549397,121.060227
+2026-05-07 22:47:04,TRK010,DRV017,South Hub,In Transit,181,80,63.8,14.87,135.8,Moderate,Rainy,Low,Refrigerated Truck,Good,71,Medium,14.63822,121.196652
+2026-05-07 22:54:04,TRK002,DRV017,South Hub,In Transit,181,59,63.8,7.33,184.1,Light,Sunny,Medium,Motorcycle Courier,Good,97,Medium,14.730574,120.967882
+2026-05-07 22:54:04,TRK019,DRV007,Airport Cargo Terminal,Delivered,2,0,99.6,9.08,0,Moderate,Rainy,High,Motorcycle Courier,Critical,70,Low,14.79946,120.922488
+2026-05-07 22:59:04,TRK004,DRV012,North Hub,Delayed,75,38,85,5.83,118.4,Light,Stormy,High,Delivery Van,Good,83,Medium,14.703031,121.044756
+2026-05-07 22:59:04,TRK011,DRV004,West Logistics Hub,In Transit,57,61,88.6,8.4,56.1,Heavy,Sunny,Low,Cargo Truck,Good,73,Medium,14.686807,121.197033
+2026-05-07 23:04:04,TRK018,DRV003,Central Depot,In Transit,209,73,58.2,13.26,171.8,Moderate,Sunny,High,Refrigerated Truck,Needs Maintenance,95,High,14.632773,120.914509
+2026-05-07 23:13:04,TRK002,DRV028,Airport Cargo Terminal,In Transit,168,45,66.4,11.43,224,Moderate,Rainy,Medium,Cargo Truck,Good,92,Medium,14.630702,120.938726
+2026-05-07 23:14:04,TRK001,DRV023,East Distribution Center,In Transit,287,79,42.6,11.72,218,Light,Rainy,High,Refrigerated Truck,Needs Maintenance,77,Low,14.508129,120.966592
+2026-05-07 23:17:04,TRK020,DRV005,East Distribution Center,Delivered,19,0,96.2,9.87,0,Moderate,Stormy,High,Motorcycle Courier,Good,88,Medium,14.673603,121.031585
+2026-05-07 23:21:04,TRK010,DRV002,North Hub,In Transit,103,62,79.4,13.1,99.7,Light,Sunny,Low,Cargo Truck,Good,91,High,14.607847,120.988078
+2026-05-07 23:22:04,TRK006,DRV023,North Hub,In Transit,82,75,83.6,11.21,65.6,Light,Stormy,Low,Cargo Truck,Critical,79,High,14.709795,121.151838
+2026-05-07 23:22:04,TRK004,DRV017,Central Depot,Delayed,68,34,86.4,12.36,120,Light,Stormy,High,Motorcycle Courier,Good,87,Low,14.765774,121.144824
+2026-05-07 23:29:04,TRK004,DRV018,West Logistics Hub,In Transit,96,58,80.8,13.94,99.3,Moderate,Stormy,Medium,Delivery Van,Needs Maintenance,73,High,14.643095,121.016763
+2026-05-07 23:33:04,TRK003,DRV025,West Logistics Hub,In Transit,141,65,71.8,11.51,130.2,Moderate,Stormy,Low,Delivery Van,Needs Maintenance,76,High,14.742219,120.917728
+2026-05-07 23:37:04,TRK004,DRV019,North Hub,In Transit,98,47,80.4,6.48,125.1,Light,Sunny,Medium,Delivery Van,Good,94,Medium,14.737756,121.038434
+2026-05-07 23:39:04,TRK016,DRV005,East Distribution Center,Delayed,60,39,88,11.98,92.3,Heavy,Sunny,High,Delivery Van,Good,82,Medium,14.710076,121.075743
+2026-05-07 23:39:04,TRK002,DRV012,East Distribution Center,In Transit,140,48,72,5.42,175,Light,Sunny,Medium,Motorcycle Courier,Critical,85,Low,14.780896,121.102542
+2026-05-07 23:39:04,TRK006,DRV019,Central Depot,In Transit,38,51,92.4,12.48,44.7,Light,Stormy,Medium,Delivery Van,Good,74,High,14.703082,121.151373
+2026-05-07 23:42:04,TRK003,DRV016,East Distribution Center,Delivered,13,0,97.4,14.76,0,Moderate,Sunny,High,Refrigerated Truck,Good,72,Medium,14.552057,121.108485
+2026-05-07 23:42:04,TRK011,DRV025,Airport Cargo Terminal,In Transit,74,43,85.2,11.26,103.3,Light,Sunny,Medium,Delivery Van,Good,72,Low,14.552323,121.041495
+2026-05-07 23:45:04,TRK001,DRV004,East Distribution Center,Delayed,153,34,69.4,12.1,270,Light,Stormy,High,Delivery Van,Critical,97,Medium,14.757453,121.145719
+2026-05-07 23:47:04,TRK007,DRV017,East Distribution Center,In Transit,116,59,76.8,14.92,118,Light,Sunny,Medium,Refrigerated Truck,Critical,86,Medium,14.63331,120.982664
+2026-05-07 23:49:04,TRK010,DRV017,South Hub,In Transit,50,58,90,14.85,51.7,Moderate,Rainy,Medium,Motorcycle Courier,Good,78,Low,14.777671,121.035252
+2026-05-07 23:54:04,TRK016,DRV012,West Logistics Hub,Delayed,144,36,71.2,10.38,240,Light,Stormy,High,Motorcycle Courier,Good,70,Medium,14.633235,121.125009
+2026-05-07 23:59:04,TRK018,DRV016,South Hub,In Transit,202,50,59.6,12.29,242.4,Light,Sunny,High,Cargo Truck,Good,92,High,14.58471,120.924286
+2026-05-08 0:06:04,TRK020,DRV010,South Hub,In Transit,281,54,43.8,12.19,312.2,Heavy,Sunny,High,Motorcycle Courier,Good,71,Medium,14.620692,121.027486
+2026-05-08 0:12:04,TRK012,DRV027,West Logistics Hub,In Transit,169,76,66.2,8.42,133.4,Heavy,Rainy,Low,Cargo Truck,Needs Maintenance,71,Medium,14.554522,121.030652
+2026-05-08 0:12:04,TRK019,DRV007,Central Depot,Delayed,272,35,45.6,10.06,466.3,Moderate,Rainy,High,Motorcycle Courier,Good,75,Medium,14.588696,121.085885
+2026-05-08 0:17:04,TRK011,DRV011,West Logistics Hub,In Transit,213,74,57.4,9.2,172.7,Moderate,Stormy,High,Delivery Van,Good,86,High,14.569443,121.160523
+2026-05-08 0:20:04,TRK005,DRV012,West Logistics Hub,In Transit,278,54,44.4,8.2,308.9,Heavy,Stormy,High,Delivery Van,Good,99,High,14.770766,121.051576
+2026-05-08 0:24:04,TRK016,DRV024,East Distribution Center,In Transit,181,54,63.8,13.24,201.1,Light,Sunny,Medium,Cargo Truck,Critical,93,High,14.641675,120.997299
+2026-05-08 0:26:04,TRK014,DRV006,Airport Cargo Terminal,In Transit,138,65,72.4,5.63,127.4,Moderate,Sunny,Low,Delivery Van,Good,72,Low,14.515547,121.000981
+2026-05-08 0:26:04,TRK016,DRV004,Airport Cargo Terminal,In Transit,174,41,65.2,9.93,254.6,Light,Sunny,Medium,Motorcycle Courier,Good,92,Low,14.563338,121.125741
+2026-05-08 0:29:04,TRK015,DRV013,North Hub,In Transit,253,77,49.4,12.01,197.1,Moderate,Stormy,High,Refrigerated Truck,Good,89,Medium,14.757089,121.181614
+2026-05-08 0:31:04,TRK009,DRV001,Central Depot,In Transit,63,52,87.4,7.44,72.7,Light,Sunny,Medium,Cargo Truck,Good,92,Medium,14.676706,121.181599
+2026-05-08 0:32:04,TRK011,DRV005,Central Depot,In Transit,68,40,86.4,11.35,102,Light,Rainy,Medium,Motorcycle Courier,Good,72,Medium,14.54965,121.111981
+2026-05-08 0:33:04,TRK006,DRV016,North Hub,In Transit,161,71,67.8,7.95,136.1,Moderate,Stormy,Low,Cargo Truck,Good,75,Medium,14.515068,120.921871
+2026-05-08 0:41:04,TRK006,DRV002,South Hub,Delivered,16,0,96.8,9.19,0,Light,Sunny,High,Refrigerated Truck,Good,96,Medium,14.542257,120.952916
+2026-05-08 0:43:04,TRK008,DRV001,Airport Cargo Terminal,In Transit,195,42,61,7.71,278.6,Moderate,Stormy,Medium,Refrigerated Truck,Good,71,Medium,14.700881,120.920979
+2026-05-08 0:43:04,TRK020,DRV007,Airport Cargo Terminal,In Transit,59,52,88.2,13.86,68.1,Heavy,Sunny,Medium,Cargo Truck,Good,76,Medium,14.525117,121.015782
+2026-05-08 0:50:04,TRK004,DRV011,South Hub,Delayed,122,30,75.6,9.39,244,Heavy,Stormy,High,Refrigerated Truck,Good,72,High,14.695056,121.194745
+2026-05-08 0:51:04,TRK013,DRV021,South Hub,In Transit,212,47,57.6,9.99,270.6,Heavy,Sunny,High,Cargo Truck,Good,73,Medium,14.611423,120.979755
+2026-05-08 0:55:04,TRK005,DRV011,Airport Cargo Terminal,In Transit,294,75,41.2,7.32,235.2,Light,Stormy,High,Motorcycle Courier,Good,99,High,14.684023,120.95011
+2026-05-08 1:03:04,TRK002,DRV013,Central Depot,In Transit,42,77,91.6,6.39,32.7,Light,Stormy,Low,Cargo Truck,Good,84,Low,14.538664,120.938414
+2026-05-08 1:11:04,TRK001,DRV023,South Hub,In Transit,43,56,91.4,12.06,46.1,Moderate,Stormy,Medium,Refrigerated Truck,Good,84,Low,14.709879,121.155878
+2026-05-08 1:11:04,TRK019,DRV030,East Distribution Center,In Transit,270,43,46,14.53,376.7,Heavy,Sunny,High,Cargo Truck,Needs Maintenance,74,Low,14.638099,120.965276
+2026-05-08 1:13:04,TRK002,DRV028,Central Depot,In Transit,286,80,42.8,5.58,214.5,Heavy,Sunny,High,Refrigerated Truck,Good,71,High,14.63794,120.917449
+2026-05-08 1:13:04,TRK009,DRV010,East Distribution Center,In Transit,167,68,66.6,8.56,147.4,Moderate,Sunny,Low,Cargo Truck,Good,92,Low,14.515006,121.173456
+2026-05-08 1:16:04,TRK005,DRV011,South Hub,In Transit,123,44,75.4,7.2,167.7,Light,Sunny,Medium,Refrigerated Truck,Good,96,Low,14.717026,121.048763
+2026-05-08 1:22:04,TRK015,DRV008,North Hub,In Transit,235,48,53,8.56,293.8,Light,Rainy,High,Motorcycle Courier,Good,74,Medium,14.608925,121.093775
+2026-05-08 1:23:04,TRK010,DRV005,Airport Cargo Terminal,In Transit,154,68,69.2,8.52,135.9,Moderate,Stormy,Low,Motorcycle Courier,Critical,90,Medium,14.503872,120.968007
+2026-05-08 1:34:04,TRK011,DRV023,Central Depot,In Transit,156,76,68.8,5.92,123.2,Moderate,Rainy,Low,Refrigerated Truck,Critical,96,Medium,14.629112,121.108739
+2026-05-08 1:37:04,TRK003,DRV010,South Hub,Delayed,140,30,72,14.33,280,Heavy,Rainy,High,Motorcycle Courier,Good,85,Medium,14.783534,121.108988
+2026-05-08 1:37:04,TRK002,DRV012,South Hub,Delayed,261,37,47.8,10.29,423.2,Heavy,Sunny,High,Delivery Van,Good,80,Medium,14.687014,121.080741
+2026-05-08 1:39:04,TRK012,DRV028,West Logistics Hub,Delayed,45,35,91,10.72,77.1,Light,Stormy,High,Cargo Truck,Good,78,Medium,14.785922,120.999225
+2026-05-08 1:39:04,TRK007,DRV013,South Hub,Delivered,6,0,98.8,9.74,0,Heavy,Sunny,High,Delivery Van,Critical,70,Low,14.505437,121.137827
+2026-05-08 1:44:04,TRK008,DRV009,South Hub,Delayed,200,39,60,11.73,307.7,Moderate,Stormy,High,Motorcycle Courier,Good,71,Medium,14.752605,121.044814
+2026-05-08 1:53:04,TRK013,DRV014,Airport Cargo Terminal,In Transit,145,66,71,8.92,131.8,Heavy,Rainy,Low,Motorcycle Courier,Good,70,Low,14.773102,120.91353
+2026-05-08 1:54:04,TRK001,DRV001,West Logistics Hub,In Transit,76,55,84.8,13.21,82.9,Moderate,Stormy,Medium,Delivery Van,Good,71,Medium,14.79324,120.960258
+2026-05-08 1:54:04,TRK010,DRV018,North Hub,Delayed,139,35,72.2,5.87,238.3,Moderate,Rainy,High,Delivery Van,Good,78,Medium,14.69366,120.946732
+2026-05-08 1:55:04,TRK008,DRV012,East Distribution Center,Delayed,71,37,85.8,14.55,115.1,Moderate,Sunny,High,Refrigerated Truck,Good,82,High,14.682372,120.992812
